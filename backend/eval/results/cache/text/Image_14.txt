@@ -1,0 +1,43 @@
+Lowell, Massachusetts
+Paul Desmond pa.desmond038@gmail.com
+796-294-2948
+Microsoft certified principal data scientist with 10 years of experience creating models
+that predict stock prices and investment returns. Achieved 23% higher improvement and
+accuracy. Seeking to expand in a growing field.
+WORK EXPERIENCE SKILLS
+Principal Data Scientist, Danaher Cortland, MA e April 2017 — March 2021 R Studio, Python, Cloudera, Data Visualization,
+Modeling, Machine Learning, Statistics,
+e Developed a vision, framework, approached and planned for each of your projects Problem Solving, Critical & Creative Thinking,
+e Set milestones as project goals, provided direction, gave team the ability to understand what is expected of Communication, Organization, Time
+them to move the projects forward Management
+e Set and communicated the desired outcome of the projects is a critical part of your role
+e Built and maintained broad process and technology development and implementation skills CERTIFICATIONS
+e Led &supported the development, optimization and migration of new or existing technologies
+e Brought the technology challenges into R&D through translating problems to implementation iui Pe fintersionel’t e
+e Developed technology concepts and guided equipment selection Z —s _ ericfes . ae a onpienid
+e Assisted inimplementation of technology from R&D to launch ertilica tion oF Professional Data Engineer
+e Supported intellectual property, marketing and sales departments with relevant expertise
+e Defined projects and led small project teams to develop innovations EDUCATION
+Hata Setentiee, AN d Bay Path University
+SEASCISIGE, ADIOS Longmeadow, MA e 2008— 2010
+Danvers, MA e September 2014 — February 2017 Niacteitclin DaraScience
+e Designed new statistical and physiological features for time series data SRA.
+e Evaluated algorithm performance in offline (in silico) and live (in vitro, in vivo) environments Becker College
+e Collaborated with software teams to implement algorithms on embedded hardware Worcester, MA e 2004— 2008
+e Maintained concise descriptions of algorithm design specifications and performance evaluations Bachelor of Science in Computer Science
+e Performed variability analyses for model optimization GPA: 3.6/4.0
+¢ Quantitatively and qualitatively evaluated new ML/AI techniques and integrate into algorithm design
+e Communicated algorithm designs and performance results to cross-functional stakeholders
+Technical Data Scientist, DELL
+Hopkinton, MA e January 2013 — August 2014
+e Provided thought leadership to deliver transformative AlOps solutions on our SaaS platform
+e Provided strategic direction to the planning, design and architecture of high quality, complex software
+systems
+¢ Worked with customers and product experts to blaze a trail in autonomous data center management
+e Solved customers’ complex IT problems using innovative analytical processes and techniques
+CONFERENCE
+The Machine Learning Conference 2019
+Open Data Science Conference 2017
+Title, Activity Name, etc. City, State e January 2019 — Present
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quid de Pythagora? Scaevolam M. Sed haec in pueris;
+Audeo dicere, inquit. Hunc vos beatum

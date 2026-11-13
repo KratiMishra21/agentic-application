@@ -1,0 +1,49 @@
+First Last a
+UAT Tester - Cardiff, United Kingdom
+- +44 1234567890
+- first.last@gmail.com
+WORK EXPERIENCE
+SKILLS
+Resume Worded, London, United Kingdom
+Tech startup producing computer software and other consumer electronics Databases:
+UAT Tester 01/2022-Present  * MSAccess
+- M2
+e Documented precise bug reports with reproduction steps to 20+ developers - DBO
+for fixing problems reported by customers. - OBIEE
+e Conducted a manual and automated test of 40+ new features, - Oracle i
+enhancements, and fixes for the websites of HNIs. - SQL Server 2000
+e Partnered with a 7-member development team to develop test plans for a
+vital element of 50+ applications. Script Languages:
+e Developed 10+ validation steps and procedures for complex test case - ASP.NET
+scenarios during regression testing. » XML
+* HTML
+Polyhire, London, United Kingdom
+Helps clients create, deliver, and optimize content and applications Testing Tools
+- Load Runner 6.5/5.6
+Software Support Analyst 10/2019 - 12/2021 - SOAP UI
+e Contributed helpful tips during user group meetings based on experiences - Selenium
+working with 130+ customers and software development teams. » Requisite Pro
+e Identified 40+ system improvements that Polyhire rolled out company-wide in
+the first 11 weeks of employment. Sel cel
+e Provided support for requirements gathering, design, and quality assurance = Eng |IEIN NIE)
+to 70+ developers through all phases of software development. , Remanian (Manive)
+-. - Spanish (Conversational)
+e Documented error reports detailing step-by-step procedures necessary for
+reproducing errors; resolved 84% of reported software defects.
+EDUCATION
+Growthsi, London, United Kingdom & Barcelona, Spain
+Provides programmable communication tools using its web service APIs University of New York
+Software Tester 11/2018 — 09/2019 Bachelor of Art
+Cultural Studies
+e Utilized Web Services Description Language (WSDL) tool to monitor data New York City, New York
+integrity between 20+ systems. 10/2011 - 06/2014
+e Discovered and notified management about defects in a high-level
+application valued at $1700K, leading to a project turnaround. OTHER
+e Recommended bug-fixing efforts during off hours, helping management save
+$3500+ in quarterly labor costs. , | Oo . enitied Gotware’ eee
+e Developed a testing framework that improved efficiency in identifying errors . ISTOB Foundation Level
+and defects before release, boosting RW's production schedule by 93%. Certification
+PREVIOUS EXPERIENCE
+Helpdesk Engineer, ABC Company, London, UK 06/2017 - 10/2018
+System Admin, XYZ Company, New York, USA 01/2016 — 05/2017
+QA Tester (Internship), ABC, New York, USA 07/2014 - 12/2015

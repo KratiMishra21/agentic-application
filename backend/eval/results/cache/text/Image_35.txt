@@ -1,0 +1,49 @@
+Data Scientist, Microsoft Certified
+Microsoft and Google certified data scientist with 9 years of experience. Seeking to increase data efficiency for Contranix, Inc. Achievements include
+creating models to predict stock price with 25% more accuracy than the historical average. Achieved 20% improvement in investment returns.
+Personal Info Experience
+Phone 2013-10 - Data Scientist
+401-439-3501 2017-12 Exend Capital Inc.
+E-mail * Fulfilled all data science duties for a high-end capital management firm.
+trishastamm@gmail.com * Created and presented models for potential holdings to fund managers.
+Linkedin Achieved 20% better returns vs historical performance.
+ee ; * Created machine learning tools that computed adjusted P/E values.
+linkedin.com/in/trishastamm __
+* Predicted stock price 25% better than traditional figures.
+Soft Skills 2012-08 - Junior Data Scientist
+2013-09
+Problem Solving ecccee Supracy Real Estate Inc.
+Expert * Collaborated with all team members to optimize Customer Relationship
+Management database for a high-volume real estate firm.
+Critical Thinking eeoeee + Increased repeat business among real estate investors by 25%.
+Expert * Decreased wasted phone and email time by 57%.
+Creative Thinking ee ate @ 2012-06 - Freelance Data Scientist
+xpert
+p 2017-12 Various
+Interpersonal Skills eeee0 + NCAAMaster: Beat 200+ statistics professors, students, and professionals in an
+Advanced NCAA pool. Didn't try to cram basketball into a framework where it didn't fit.
++ FootForest: Used random forest regressor to predict fantasy football scores.
+Hard Skills * Pylearn 2: Regular contributor to Machine Learning project on GitHub.
+R Studio, Python, eceoee -
+PERL, NoSQL, Education
+Hadoop, VB, 2008 - BS in Statistics, Syracuse University
+loudera . . . -
+¢ per 2012 * Excelled in machine learning and data science coursework.
+* Completed a senior project to predict waitress tips in a busy Boston restaurant.
+Machine Learning eceeee Used decision trees, regression models, and SVM.
+Expert + President, Al club.
+Data Visualization eecece Microsoft Professional Program for Data Science
+Expert n é
+ae + Completed all 10 required courses in Data Science (120 hours).
+Modeling eeeee * Mastered 10 crucial data science skills.
+Expert
+‘Siaiistics eccocee Additional Activities
+Expert * Article “Machine Learning in the Next 10 Years" cited in Forbes.
+Debugging ececeed * Leader of bi-monthly hiking club.
+Advanced + Volunteer monthly at the Boylston St. Soup Kitchen.
+Certifications
+Microsoft Professional Program Certificate in Data Science
+GCP - Google Certified Professional Data Engineer
+Conferences
+2016 AAAI Conference on Artificial Intelligence
+2014 The Machine Learning Conference

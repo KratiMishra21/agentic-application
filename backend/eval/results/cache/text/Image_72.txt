@@ -1,0 +1,38 @@
+N N ITR 1 Experience
+J AC O B S Predovic-Zemlak
+Los Angeles, CA || Director of Data Science || 04/2018 - present
+e Deep understanding of data domains, models, and implications for
+analytics use in at least one industry including telecommunications, cable,
+finance, media, advertising, or similar
+¢ Deep working knowledge of SDLC methodologies (Agile/Rational)
+e Hands on experience in engineering tooling, practices and processes,
+experience managing project during engineering and delivery phases
+e Strong team building and leadership skills...balance of hands on and
+address effective delegation
+838 Jamaal Forge,
+Houston, TX Bogan, Heaney and Quigley
+Los Angeles, CA || Data Science || 08/2012 - 11/2017
+tel +1 (655) 215 4527 ¢ Fluency in Python and scripting in a Unix/Linux environment
+e Experience in machine-learning and deep-learning
+e Background in natural language processing desirable
+e Experience in web-based user interface generation
+e¢ Background in protein sciences highly preferable
+e Is passionate about applications, analytics, end-user productivity
+e Experience with object-oriented coding languages such as Java and
+Python
+e Exposure to AWS Lambda, AWS S3, Kafka, Redshift, Sage Maker
+Education
+Fashion Institute of Technology
+Bachelor's in Computer Science
+Skills
+e A professional problem solving and conflict resolution
+¢ Significant experience with NLP problems
+e Experience using Al/ML to combine data from multiple modalities in the
+pursuit of novel insights
+e Understanding of and experience with developing and delivering
+“Explainable Al” solutions
+e Have experience in databases, analytics, big data systems or business
+intelligence products (Tableau, PowerBl)
+e Aptitude for writing machine learning algorithms
+¢ Studying Statistics, Economics, Computer Science, Mathematics, or
+another quantitative field

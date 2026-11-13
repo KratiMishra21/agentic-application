@@ -1,0 +1,46 @@
+6 San Francisco, CA 12345
+Fl rst La st +1 234 567-890
+first.last@resumeworded.com
+Data Scientist linkedin.com/in/resumeworded
+Data Scientist with three years of experience in analyzing large data sets and coming
+up with data-driven insights for early-stage technology companies. Worked in teams
+of 8-12 team members.
+EXPERIENCE SKILLS
+Resume Worded, New York, NY Java
+C++
+Data Scientist Python
+January 2018 - Present MySQL / SQL
+e Proposed and implemented a new targeting model, generating $1M in Hadoop
+wealth management sales. Customer requirement
+e Led team of 8 peers to research market entry strategies for a new business prioritization
+line, increasing market penetration in 12 states. Problem Solving
+e Worked with Sales, IT and marketing teams to optimize key workflows to Data optimization Knowledge
+identify costs, results and opportunities, streamlining business resources and skills
+by improving internal system integration.
+Growthsi, Boston, MA EDUCATION
+Associate Data Scientist
+Resume Worded
+uly 2015 - January 2018 : :
+si aicaallle id University
+e Implemented demand forecasting models, improving data forecast accuracy .
+by 45%, also won ‘Innovation award’ for the same project Bachelor of Science:
+2 ; : ; Computer and Information
+e Contributed to company blog posts, promoting the company's analytics Sciences
+platform, increasing customer traffic by 75%. May 2015
+8 Brenidied eigance to members and parciclpatest in Sine iapeeeneneal New York, NY
+projects establishing the company as a leader in data science.
+e Awards: Dean’s List 2015
+Le)
+Resume Worded, Boston, MA (Top 10%).
+Data Scientist Intern 6 NGMnIetes BOG eat
+— — study abroad with
+January 5 - June A Singapore University.
+e Worked across multiple functional departments translating business
+problems into solvable cases with emphasis on anticipating future ad-hoc OTHER
+needs.
+e Offered approaches to simplify data integration processes and standardize « Wolontecredina
+data feeds across systems, reducing data latency from 8 days to 1 day. 3-month data science
+e Collaborated with other teams across Microsoft and developed key metrics Project, run by ACB
+to achieve business outcomes. Corporation Inc.
+e Considered a valuable development team asset, awarded with ‘Intern
+Appreciation Letter’ on completing internship.

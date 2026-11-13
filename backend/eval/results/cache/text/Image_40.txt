@@ -1,0 +1,46 @@
+\ +1-156-540-5817 @ dwighttate@gmail.com
+9 Dublin, Ireland
+Data Science Intern Computer Science
+Borer Ltd Engineering(B.E.)
+2015- Ongoing 9 Dublin, Ireland Chitkara University
+Borer Ltd is a company that offers B2B Sales Prospecting Solution for 2001- Ongoing @ Dublin, Ireland
+Scaling Startups and Fast Growth Companies.
++ Extracted data (2500 customer reviews). Converted it into a readable
+form and recorded it in a text file Bachelor of Science.
+* Managed team of 12 people . e m
+* Built web app that used advanced statistical models to predict user Mathematics
+behavior, used by 300+ city teams Middle East Technical University
+* Provided frequency and empirical data analysis using Python & 2000-2001 9 Dubiin, Ireland
+(pymorphy2, re, numpy, matplotlib)
+Data Science Intern VOLUNTEERING
+Heller => So
+4 2013-2015 9 Dublin, Ireland i i
+Heller is a software platform that provides video analysis and coaching Applied Cryptography Winter
+tools for sports teams School
+* Completing an immersive 10-week program called Node that is Institute of Applied Mathematics
+centered on Data Science. 6 02/2019 - 03/2019
+* Successfully completed the POC which helped my institute to gain 2 @ Middle East Technical University
+ORE OSCE, 20-hour program in 10 days with a certificate
+Data Science Intern Combinatorics and Geometry-
+Hudson P’ . A
+4 - Fernando Rodriguez Villegas
+3 2010-2013 9 Dublin, Ireland i cial Z
+Hudson PLC is a hub for educational material and question papers of sea at Mas jomatics a
+Guru Gobind Singh Indraprastha University (GGSIPU) Delhi  r/2018 Mickie Ess iclecnnicel Univers ny
+* Build a real-time analytics dashboard using Tableau and D3,js that at Cahit Arf Lecture
+portrays the processed output.
++ Analyzed massive social networks (350+ million vertices) using a
+variety of tools (Hive, Pig, Python). Semesterbreak
+* Analyzed massive social networks (350+ million vertices) using a Undergraduate-Graduate
+variety of tools (Hive, Pig, Python).
+Algebra Program
+“ . Nesin Mathematics Village
+Business Development/Data Science Intern €8 01/2018 Sirince, izmir
+Rolfson About 60-hour program in 2 weeks
+68 2006-2010 Dublin, ireland
+Rolfson is a digital media start up which creates polls for news sites: ‘our
+technology gives users orientation by intuitively visualising opinions’.
+* Reduced time spent by user per session by an average of 12 secs.
+* Performed ad-hoc data visualizations using ggplot2 in R for
+measuring current model metrics.
+www.enhancv.com Poweredby (CX? Enhancu

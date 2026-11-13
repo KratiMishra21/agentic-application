@@ -10,9 +10,21 @@ from config import supabase, groq_client
 # In production this would be Redis — for prototype, memory is fine
 _sessions = {}
 
+STATE_ORDER = {
+    "consent": 0,
+    "salary": 1,
+    "salary_negotiation": 2,
+    "hr_questions": 3,
+    "closing": 4,
+    "done": 5,
+}
+
 
 def create_session(call_sid: str, candidate_id: str, job_id: str):
     """Create a new call session when a call connects."""
+    if call_sid in _sessions:
+        return _sessions[call_sid]
+
     # Fetch candidate info
     candidate = supabase.table("candidates").select(
         "id, name, phone"
@@ -41,6 +53,9 @@ def create_session(call_sid: str, candidate_id: str, job_id: str):
         "questions": questions,
         "current_question_index": 0,
         "state": "consent",           # current state in the conversation flow
+        "state_history": ["consent"],
+        "turn_count": 0,
+        "negotiation_prompt_count": 0,
         "transcript": [],             # list of {"question": ..., "answer": ...}
         "salary_answer": None,
         "salary_accepted": None,
@@ -61,8 +76,22 @@ def end_session(call_sid: str):
         print(f"[conversation] Session ended: {call_sid}")
 
 
+MAX_CALL_TURNS = 12
+
 # ─── State machine ───
 # States: consent → salary → salary_negotiation → hr_questions → closing → done
+
+def _transition_state(session: dict, next_state: str):
+    """Track state progression without allowing backward movement in the call flow."""
+    current_state = session.get("state")
+    if current_state and next_state in STATE_ORDER and current_state in STATE_ORDER:
+        current_order = STATE_ORDER[current_state]
+        next_order = STATE_ORDER[next_state]
+        if next_order < current_order and next_state != current_state:
+            raise ValueError(f"Illegal state transition from {current_state} to {next_state}")
+    session["state"] = next_state
+    session.setdefault("state_history", []).append(next_state)
+
 
 def process_response(call_sid: str, transcribed_text: str) -> dict:
     """
@@ -80,22 +109,28 @@ def process_response(call_sid: str, transcribed_text: str) -> dict:
     if not session:
         return {"action": "end_call", "audio_file": "closing"}
 
+    if session.get("turn_count", 0) >= MAX_CALL_TURNS and session.get("state") not in ["done", "closing"]:
+        session["state"] = "done"
+        _update_candidate_status(session, "pending_human_review")
+        return {"action": "end_call", "audio_file": "closing", "state": "done"}
+
     state = session["state"]
     text = transcribed_text.lower().strip()
+    session["turn_count"] = session.get("turn_count", 0) + 1
 
     print(f"[conversation] State: {state} | Response: {transcribed_text}")
 
     # ── STATE: consent ──
     if state == "consent":
         if _is_yes(text):
-            session["state"] = "salary"
+            _transition_state(session, "salary")
             session["transcript"].append({
                 "question": "Do you consent to proceed?",
                 "answer": transcribed_text
             })
             return {"action": "play_audio", "audio_file": "salary_question", "state": "salary"}
         else:
-            session["state"] = "done"
+            _transition_state(session, "done")
             session["transcript"].append({
                 "question": "Do you consent to proceed?",
                 "answer": transcribed_text
@@ -116,7 +151,7 @@ def process_response(call_sid: str, transcribed_text: str) -> dict:
 
         if salary and budget and salary <= budget:
             # Salary within budget — proceed to HR questions
-            session["state"] = "hr_questions"
+            _transition_state(session, "hr_questions")
             session["salary_accepted"] = True
             return {
                 "action": "play_audio",
@@ -124,8 +159,18 @@ def process_response(call_sid: str, transcribed_text: str) -> dict:
                 "state": "hr_questions"
             }
         elif salary and budget and salary > budget:
-            # Salary over budget — negotiate
-            session["state"] = "salary_negotiation"
+            # Salary over budget — negotiate once per call
+            session["negotiation_prompt_count"] = session.get("negotiation_prompt_count", 0) + 1
+            if session["negotiation_prompt_count"] > 1:
+                session["state"] = "done"
+                session["salary_accepted"] = False
+                _update_candidate_status(session, "rejected")
+                return {
+                    "action": "end_call",
+                    "audio_file": "salary_rejected",
+                    "state": "done"
+                }
+            _transition_state(session, "salary_negotiation")
             return {
                 "action": "play_audio",
                 "audio_file": "salary_over_budget",
@@ -147,7 +192,7 @@ def process_response(call_sid: str, transcribed_text: str) -> dict:
         })
 
         if _is_yes(text):
-            session["state"] = "hr_questions"
+            _transition_state(session, "hr_questions")
             session["salary_accepted"] = True
             return {
                 "action": "play_audio",
@@ -155,7 +200,7 @@ def process_response(call_sid: str, transcribed_text: str) -> dict:
                 "state": "hr_questions"
             }
         else:
-            session["state"] = "done"
+            _transition_state(session, "done")
             session["salary_accepted"] = False
             _update_candidate_status(session, "rejected")
             return {
@@ -186,7 +231,7 @@ def process_response(call_sid: str, transcribed_text: str) -> dict:
             }
         else:
             # All questions done
-            session["state"] = "closing"
+            _transition_state(session, "closing")
             return {
                 "action": "end_call",
                 "audio_file": "closing",
@@ -266,7 +311,7 @@ def _extract_salary(text: str) -> int | None:
 
 
 def _generate_summary(session: dict) -> str:
-    """Generate structured summary using Groq."""
+    """Generate structured summary using Groq with bounded retries and human fallback."""
     transcript_text = "\n".join([
         f"Q: {item['question']}\nA: {item['answer']}"
         for item in session["transcript"]
@@ -301,24 +346,27 @@ Provide a clear hiring recommendation with justification based on all of the abo
 
 Write only the report. No preamble, no thinking tags, no meta-commentary. Output must be clean professional text only."""
 
-    try:
-        response = groq_client.chat.completions.create(
-            model="qwen/qwen3.6-27b",
-            messages=[
-                {"role": "system", "content": "You are a professional HR assistant."},
-                {"role": "user", "content": prompt}
-            ],
-            max_tokens=600,
-            temperature=0.3,
-            extra_body={"reasoning_effort": "none"}
-        )
-        summary = response.choices[0].message.content.strip()
-        # Strip Qwen thinking tags
-        summary = re.sub(r'<think>.*?</think>', '', summary, flags=re.DOTALL).strip()
-        return summary
-    except Exception as e:
-        print(f"[conversation] Summary generation failed: {e}")
-        return "Summary could not be generated."
+    for attempt in range(1, 3):
+        try:
+            response = groq_client.chat.completions.create(
+                model="qwen/qwen3.6-27b",
+                messages=[
+                    {"role": "system", "content": "You are a professional HR assistant."},
+                    {"role": "user", "content": prompt}
+                ],
+                max_tokens=600,
+                temperature=0.3,
+                extra_body={"reasoning_effort": "none"}
+            )
+            summary = response.choices[0].message.content.strip()
+            summary = re.sub(r'<think>.*?</think>', '', summary, flags=re.DOTALL).strip()
+            if summary:
+                return summary
+        except Exception as e:
+            print(f"[conversation] Summary generation failed (attempt {attempt}/2): {e}")
+
+    print("[conversation] Summary generation failed after retry budget; flagging for human review.")
+    return "Summary could not be generated. Flagged for human review."
 
 
 def _update_candidate_status(session: dict, status: str):
@@ -335,13 +383,16 @@ def _save_summary(session: dict, summary: str):
     """Save call summary and update final status in Supabase."""
     try:
         salary_accepted = session.get("salary_accepted")
-        final_status = "interviewed" if salary_accepted else "rejected"
+        if "Flagged for human review" in summary:
+            final_status = "pending_human_review"
+        else:
+            final_status = "interviewed" if salary_accepted else "rejected"
 
         supabase.table("candidates").update({
             "status": final_status,
             "call_summary": summary,
         }).eq("id", session["candidate_id"]).execute()
 
-        print(f"[conversation] Summary saved for candidate {session['candidate_id']}")
+        print(f"[conversation] Summary saved for candidate {session['candidate_id']} with status {final_status}")
     except Exception as e:
         print(f"[conversation] Failed to save summary: {e}")

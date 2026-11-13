@@ -1,0 +1,54 @@
+Robert Smith
+CONTACT DETAILS
+: » . 1a
+Data Scientist Trainee (123)-456-7899
+Info@qwikresume.com
+www.qwikresume.com
+PERSONAL STATEMENT
+To obtain a position as a Data Architect in a collaborative environment ‘SKILLS
+utilizing my creativity and technical skills. The position must demandahigh Data Architecture, Data
+degree of self-motivation and the ability to drive data-centric solutions for Modeling, Big Data, SQL.
+complex business problerns, | most enjoy solving problerns that require my
+data modeling, analytics, and solution architecture expertise,
+LANGUAGES
+WORK EXPERIENCE
+English (Native)
+Data Scientist Trainee French (Professional)
+ABC Corporation- March 2014 - April 2016 Spanish (Professional)
+Responsibilities:
++ Business Opportunity Network Kinetix provides Business Assurance and INTERESTS
+Revenue solutions to mobile carriers, enabling non-intrusive access to Climbing
+live network traffic for Immediate analysis, decisions, and action on Shab serdig
+revenue-impacting events. Cooking
++ Examples include Fraud Detection (International Revenue Sharing Reading
+Fraud, Identity Fraud, SIM Box By-Pass Fraud), 911 Outage, Network
+Operations, and Custorner Experience.
++ My Contributions Model complex mobile carrier problems through using REFERENCES
+statistical, algorithmic, mining, and visualization techniques. PS sore
++ Produce operable insights using supervised and unsupervised machine Name)
+learning, Reference - 2 (Company
+«= Integrate live data from multiple network protocols, Name)
++ Create live data analytics applications that make data-driven decisions
+on each event as it enters the data pipeline based on rules discovered
+through machine learning,
++ Deployed on the HP Helion Public Cloud dernonstrating a scalable cloud
+version of network data analytics application,
+Data Scientist
+ABC Corporation- 2012 - 2014
+Responsibilities:
++ Worked on, multiple projects to leverage statistical learning/machine
+learning algorithms to automate Alternate Asset Servicing.
+* The automation helped NT to reduce errors and imprave operational
+efficiency.
+= Further, developed BI reports that provided predictive analytics &
+Reporting with dashboards on analyst performance, client activity,
+future workload & anomalies based on data collected from discrete
+applications.
+* Defined Project Scope, project Charter & Business Case Prototype
+machine learning algorithm for POC (Proof Of Concept) Performed Data
+Cleaning, features scaling, features engineering, Developed predictive
+models for use in machine learning platform using the scikitlearn
+python framework Improved statistical models using learning curves,
+parameter curves, feature selection, and regularization,
++ Perforrned ad-hoc data analysis for custorner insights using hive on
+© This Ere Resuine Template 's the copyright of Quikresume.com. Usage Guidelines

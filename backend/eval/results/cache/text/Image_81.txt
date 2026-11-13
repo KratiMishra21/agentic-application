@@ -1,0 +1,39 @@
+5021 Waters Fall, Philadelphia, PA
++1 (555) 335 7759
+EXPERIENCE EDUCATION
+FRANECKI, SCHROEDER AND PAUCEK SCHOOL OF THE ART INSTITUTE OF CHICAGO
+Philadelphia, PA | Data Science Consultant 10/2019 - present Master's in Statistics
+e Extensive experience with statistical modelling techniques
+e Experience connecting Tableau or other visualization systems and
+using for dashboarding or analysis
+e Working Knowledge or experience of using modeling tools like Knime, SKILLS
+Rapidminer, H2O, SAS
+e Experience with Machine Learning algorithms using Spark ML/MLlib, * You have developed capabilities with data modeling and
+TensorFlow, R and Notebooks like Zeppelin, Jupyter complex big data analyses
+e Data engineering skills in using big data processing and streaming * You are business facing with strong business analysis
+platforms Apache Spark and Apache Kafka, Hadoop skills and a proven consultative approach
+e Prior experience with data transformations, filtering, data aggregation is * Your future colleagues help you with questions and
+useful challenges. Moreover, there is a pleasant, informal
+e In-depth understanding of SQL and Power BI working atmosphere
+¢ Competent in machine learning principles and techniques ¢ With your passion, you can make a daily difference for
+e Experience with at least one programming language (e.g., Python, R, our customers in the enterprise market with the help of
+C++, Java) the latest Microsoft technology
+e We have a strong focus on the career and development
+opportunities. Every colleague will have a career advisor
+WHITE INC who works with you to create a plan and guides you
+Philadelphia, PA | Data Science Consultant 02/2015 - 06/2019 through the many training opportunities we offer
+e Depth of knowledge in at least one OR/ML skill area (e.g., optimization,
+simulation, machine learning, statistics)
+e Demonstrated aptitude for independent learning, logical analysis,
+problem identification, and problem solving
+e Familiarity with deep learning, natural language processing, computer
+vision, recommender systems, experimentation (e.g., A/B testing)
+e Practical experience designing and building machine learning,
+optimization and simulation models
+¢ Experience in using cloud platforms and parallel processing to scale
+model development/ deployment
+e Domain knowledge in the airline industry
+e PhD in Stats, Operations Research, Applied Math, Physics,
+Engineering, Economics (applied micro, applied econometrics,
+empirical |O, labor, finance, behavioral, applied macro/time series), or
+related technical field

@@ -33,7 +33,6 @@ def initiate_call(candidate_id: str) -> dict:
     Called by POST /call/initiate from HR dashboard.
     """
     try:
-        # Fetch candidate
         result = supabase.table("candidates").select(
             "id, name, phone, job_id, status"
         ).eq("id", candidate_id).single().execute()
@@ -45,30 +44,41 @@ def initiate_call(candidate_id: str) -> dict:
         if candidate["status"] not in ["shortlisted"]:
             return {
                 "status": "error",
-                "message": f"Candidate status is '{candidate['status']}' — only shortlisted candidates can be called"
+                "message": f"Candidate status is '{candidate['status']}' - only shortlisted candidates can be called"
+            }
+
+        reserve_response = supabase.table("candidates").update(
+            {"status": "calling"}
+        ).eq("id", candidate_id).eq("status", "shortlisted").execute()
+
+        if not (reserve_response.data or []):
+            return {
+                "status": "error",
+                "message": "Candidate is already being called or is no longer shortlisted.",
             }
 
         phone = candidate["phone"].strip()
-        # Ensure Indian number format
         if not phone.startswith("+"):
             phone = f"+91{phone}"
 
-        # Twilio calls your webhook when candidate picks up
-        call = twilio_client.calls.create(
-            to=phone,
-            from_=TWILIO_PHONE_NUMBER,
-            url=f"{NGROK_URL}/call/webhook?candidate_id={candidate_id}&job_id={candidate['job_id']}",
-            status_callback=f"{NGROK_URL}/call/status",
-            status_callback_method="POST",
-            status_callback_event=["completed"],
-        )
+        try:
+            call = twilio_client.calls.create(
+                to=phone,
+                from_=TWILIO_PHONE_NUMBER,
+                url=f"{NGROK_URL}/call/webhook?candidate_id={candidate_id}&job_id={candidate['job_id']}",
+                status_callback=f"{NGROK_URL}/call/status",
+                status_callback_method="POST",
+                status_callback_event=["completed"],
+            )
+        except Exception:
+            supabase.table("candidates").update({"status": "shortlisted"}).eq("id", candidate_id).execute()
+            raise
 
-        # Update candidate status
         supabase.table("candidates").update(
             {"status": "call_initiated"}
         ).eq("id", candidate_id).execute()
 
-        print(f"[call_handler] Call initiated: {call.sid} → {phone}")
+        print(f"[call_handler] Call initiated: {call.sid} -> {phone}")
         return {"status": "success", "call_sid": call.sid, "to": phone}
 
     except Exception as e:

@@ -1,0 +1,51 @@
+MINDA HERRAN men
+(371) 924-4670 Fy
+Tester
+123 Oak Street, Charlotte, NC 28202 [J
+PROFILE EMPLOYMENT HISTORY
+Dedicated and detail-oriented ©® Senior Tester at IBM, NC
+Tester with 1 year of experience May 2023 - Present
+in software testing, adept at * Leda team of 10 testers in successfully completing the testing phase
+identifying and troubleshooting of a major software project for a Fortune 500 client, resulting in a
+issues to ensure optimal 20% reduction in reported defects post-release and contributing to
+system performance. Proficient a 15% increase in overall client satisfaction.
+in various testing methodologies, * Developed and implemented an automated testing framework that
+documentation, and collaboration increased test coverage by 30% and reduced average testing time by
+with cross-functional teams. 25%, leading to faster product releases and a more efficient testing
+Committed to continuous learning process.
+and staying current with industry * Collaborated with cross-functional teams to identify and address
+trends to deliver high-quality over 300 critical software issues, ultimately improving system
+results. performance by 18% and reducing customer support calls by 12%.
+© Junior Tester at Cisco Systems, NC
+LINKS Sep 2022 - Apr 2023
+SEE + Implemented a comprehensive testing strategy that increased
+linkedin.com/in/mindaherran overall software quality by 35% and reduced critical defects by 20%
+for Cisco's flagship product line.
+* Developed and executed over 2,000 test cases for a major software
+SKILLS release, resulting in a 99% pass rate and contributing to a successful
+a on-time product launch.
+Selenium + Identified and reported over 500 software defects, leading to a 25%
+a reduction in customer-reported issues post-release.
+JUnit * Collaborated with cross-functional teams to improve
+_—————ESE=E communication and streamline the testing process, reducing
+LoadRunner testing time by 15% and increasing efficiency.
+TestNG
+_—_ EDUCATION
+Appium TT
+—————————EE Bachelor of Science in Software Testing and Quality Assurance at
+Jenkins North Carolina State University, Raleigh, NC
+—EEE Sep 2017 - May 2022
+JIRA Relevant Coursework: Software Engineering, Requirements Analysis, Test
+Automation, Quality Assurance Principles, Programming Languages (Java,
+Python, C++), Database Management, Web Application Testing, Mobile
+LANGUAGES Application Testing, Usability Testing, Performance Testing, and Security
+EO Testing.
+English
+Japanese CERTIFICATES
+ISTQB Certified Tester
+Jun 2021
+HOBBIES
+Se Certified Software Test Professional (CSTP)
+Photography Jul 2019
+Gardening
+Playing the guitar MEMBERSHIPS

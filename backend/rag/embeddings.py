@@ -4,7 +4,6 @@ import hashlib
 import re
 import chromadb
 import chromadb.utils.embedding_functions as ef
-from config import CACHE_DIR
 
 # ─── ChromaDB Setup ───
 CHROMA_DIR = os.path.join(os.path.dirname(__file__), "chroma_db")

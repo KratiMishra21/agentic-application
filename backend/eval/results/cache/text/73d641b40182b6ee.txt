@@ -1,0 +1,48 @@
+SOFTWARE TESTER
+SUMMARY CONTACT
+I've been searching for the ideal field of work that suits my passions and skills. | usually info@resumekraft.com
+question everything and see different paths and possibilities for any encountered 202-555-0120
+systems, and based on these attributes | know that the best field for me is IT, Chicago, Illinois, US
+specifically Quality Assurance. linkedin.com/resumekraft
+The breakthrough came when | decided to help a programmer friend who is developing
+iOS applications. Working together with him and running different test scenarios, | found EDUCATION
+out more about what a QA actually does. | eventually took on the role of a software ———i
+tester, familiarizing myself with manual testing techniques. Surveying
+The experience | have gained so far has taught me the basic principles of software San Jose State University
+testing. To further my knowledge, | have studied for the ISTQB Foundation Level and got 2009 - 2012
+my certificate. Curiosity has started to turn into passion quickly once | discovered the Accounting
+interesting challenges that a software tester has to tackle every day. Northeastern University
+2005 - 2009
+SKILLS
+a. CERTIFICATION
+¢ Critical thinking, detail oriented, perseverance and determination, self-learner, —_————_
+creativity, team player, stress resistance, disciplined. Certified tester - Foundation
+¢ Organizational skills, communication Level
+* Methods of testing the product: boundary value analysis, equivalence partitioning, ISIae
+state transition, requirements traceability matrix, manual testing, acceptance BBST Foundations
+testing, negative testing, functional testing, usability testing, compatibility testing, 05.06.2020
+design testing, black box testing, regression testing, smoke testing, integration
+testing Programming basics with
+e Jira: add an issue (story, bug, sub-task), review existing tickets, follow the direction Python
+of the project using dashboard Sonn
+e Confluence: review and analyze documentation, add comments on the
+documentation COURSES
+e Charles: capturing and modifying incoming/outgoing data BBST - Foundation level
+e Using Chrome DevTools for: inspecting elements, editing elements in the webpage, Altom Consulting
+testing the webpage on different layouts, following the received requests, throttle May 2020 - Jun 2020
+Internet connectivity, blocking requests . . .
+, ; , Programming Basics with
+e Postman: create collections, send requests, edit requests, verify server response, Python
+adding or editing headers SoftUni Jan 2020 - Mar 2020
+¢ GIT: working with branches
+Testing Course
+Cluj Testing Community
+EXPERIENCE Feb 2020 - Mar 2020
+Software Tester Learn SQL
+LazyFox Jun 2019 - Mar 2020 Codecademy.com
+What started out as wanting to help my friend turned into me wanting to learn more and Jul 2020 - Jul 2020
+so | volunteered as a tester for my friend's projects. | was doing manual software testing
+on several iOS applications, to be precise arcade type games. We collaborate through LANGUAGES
+Atlassian Jira as | tested new iterations of the apps, that are still under development. ———
+Software Tester English
+YeParking Solutions Jun 2020 - Dec 2020 French

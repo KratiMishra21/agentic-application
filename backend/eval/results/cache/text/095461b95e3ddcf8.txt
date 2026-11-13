@@ -1,0 +1,48 @@
+Shronda Gmeiner
+Functional Tester
+@ shronda.gmeiner@gmail.com Profile
+& (588) 566-4309 Dedicated Functional Tester with 1 year of experience in meticulously evaluating
+9 123 Maple Street, Concord, software applications to ensure optimal performance and user experience.
+NH 03301 Proficient in various testing methodologies, bug tracking tools, and documentation
+processes. Adept at collaborating with cross-functional teams to meet project
+A deadlines and deliver high-quality results. Committed to continuous learning and
+Education staying current with industry trends and best practices.
+Bachelor of Science
+in Software Engineering ‘
+at University of New Employment History
+Hampshire, Durham, NH Functional Tester at Cognizant Technology Solutions, NH
+Sep 2018 - May 2022 May 2023 - Present
+Relevant Coursework: Software * Led a team of 5 testers in successfully completing the functional testing phase
+Development, Algorithms for a major client's software upgrade project within the stipulated time frame
+and Data Structures, of 6 months, resulting in a 20% reduction in reported defects post-release.
+Object-Oriented Programming, * Streamlined the functional testing process by implementing automation tools
+Computer Networks, Database and continuous integration, resulting in a 30% increase in overall testing
+Systems, Operating Systems, efficiency and a 15% decrease in project delivery time.
+Web Application Development, * Devised and executed test plans for a critical financial application, identifying
+Mobile App Development, and resolving over 100 high-priority defects before the product launch,
+Software Quality and Testing, ensuring a smooth and seamless user experience for over 10,000 end users.
+Software Architecture and Associate Functional Tester at Fidelity Investments, NH
+Design, and Artificial Intelligence. Jul 2022 - Mar 2023
+* Successfully identified and resolved over 150 critical software defects in the
+Link company's flagship application, leading to a 30% improvement in overall
+Inks system performance and reliability.
+linkedin.com/in/shrondagmeiner * Streamlined the functional testing process by implementing automated test
+scripts, reducing the testing cycle time by 40% and increasing test coverage by
+25%.
+Skills * Actively collaborated with cross-functional teams to develop and execute
+Selenium test plans for three major product releases, resulting in a 20% reduction
+a in post-release defects and contributing to a 15% increase in customer
+JUnit satisfaction ratings.
+TestNG a
+—_—____. Certificates
+Appium ISTQB Certified Tester Foundation Level (CTFL)
+May 2022
+Jenkins " .
+en Certified Agile Tester (CAT)
+JIRA Sep 2020
+LoadRunner .
+———— Memberships
+International Software Testing Qualifications Board (ISTQB)
+Languages Association for Software Testing (AST)
+English
+Japanese

@@ -80,6 +80,8 @@ scheduler.add_job(
     minutes=15,
     id="scheduled_call_dispatcher",
     replace_existing=True,
+    max_instances=1,
+    coalesce=True,
 )
 
 if not scheduler.running:

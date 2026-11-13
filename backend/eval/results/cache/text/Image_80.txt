@@ -1,0 +1,31 @@
+14357 Wiegand Drive, Los Angeles, CA
+PHONE
++1 (555) 809 7046
+EXPERIENCE EDUCATION
+Dare Inc Fashion Institute of Design & Merchandising
+Dallas, TX // Director of Data Science // 07/2019 — present Bachelor's in Computer Science
+e Experience implementing scalable, distributed, and highly
+available systems using Google Could Platform SKILLS
+e Experience with Google Al Platform/Vertex Al, Kubeflow
+and Airflow ¢ Experience with statistical and modeling techniques such
+* Experience in data processing using SQL and PySpark as analysis of variance, sampling plans, regression
+training and testing, particularly for real-time and near ¢ Insight/analytical work experience
+real-time models e Experience with at least one of Python/R
+e Understanding of ad technologies and how they are * Database/SQL experience
+evolving in the new media landscape and the roles of * Knowledge of Machine Learning
+display Windows OS
+¢ Excellent knowledge of data structures and algorithms
+Boehm, Borer and Effertz * Data Munginig Skills a
+Dallas, TX // Data Science // 12/2013 - 02/2019 ¢ Comfort working remotely and experience with Github
+e Cyber analysis or SEIM systems
+e Pharmaceutical product use, managed care,
+medical/hospital claims and structure/business needs of
+pharmaceutical customers
+e Analytical experience with longitudinal consumer data
+e Use of high volume healthcare data, particularly
+prescription or claims data
+e Hands-on data science director who can lead and conduct
+deep-dive analyses to identify the needs and priorities of
+the business
+e Manage, develop, and motivate a group of data scientists
+¢ Work in an agile format to deliver products to customers

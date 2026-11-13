@@ -1,0 +1,50 @@
+. tmathers@email.com
+Trish Mathers 123 456.7090
+. . Bellevue, WA
+Entry-Level Data Scientist Linkedin
+Innovative and scientifically rigorous graduate with significant data science
+internship experience to bring to the table. With a team-oriented attitude,
+I'm eager to contribute my abilities in quantitative modeling and
+experimentation to enhance the experience of global Pinterest users.
+WORK EXPERIENCE SKILLS
+Niantic ¢ Programming: SAS (base
+D. gg SAS and Macros), SQL
+ata Scientist Intern « Supervised Learning:
+Seattle, WA | April 2022 - December 2022 linear and logistic
+* Developed a program in SAS that automated refinement of linear regressions, decision
+regression models for specific segments of a customer base that trees, support vector
+saved 22 hours of labor per month. machines (SVM)
+« Received, cleaned, and prepped data from client using SAS, SQL, and « Unsupervised Learning: k-
+Excel to help data scientists build marketing mix models that resulted means clustering,
+in a lift in ROI of 10 basis points. principal component
+analysis (PCA)
+Seattle University Tutor Center * Data Visualization: Excel,
+Statistics and Mathematics Tutor Soop shects
+Seattle, WA | April 2020 - April 2022
+« Assessed students’ learning to determine learning weaknesses and EDUCATION
+needs, successfully helping students perform 13% better in algebra, B.S
+pre-calculus, calculus, and statistics undergraduate courses. =, "
+* Met with 30+ students per week through online learning platforms or Mathematics and
+in a 1:1 setting at the tutor center. Economics
+* Scheduled weekly appointments for students, and set schedules for Seattle University
+student statistics and math tutors. September 2019 - April 2023
+* Communicated with professors about curriculum, and submitted Seattle, WA
+reports 2 times per week to maintain up-to-date learning plans for GPA: 3.7
+students.
+Relevant courses
+¢ Intermediate
+PROJECTS programming
+¢ Probability & Statistics
+Fantasy Football Models * Linear Algebra
+¢ Aggregated and prepped 3 years of fantasy football projection data * Applied Econometrics
+from 3 independent sources into a MySQL database. * Game Theor
+* Created a random forest model in SAS, combining disparate sources
+A Hea ¢ Calculus 1-3
+into one projection that outperformed the mean absolute error of
+the next best projection by 15%.
+Entertainment Engine
+« Aggregated data from IMDB and Rotten Tomatoes, and used k-
+nearest-neighbors in SAS, constructing an enhanced entertainment
+selection targeted to reach 15- to 25-year-olds.
+* Improved methodologies to save an average of 12 minutes per
+movie selection and 3 minutes per song selection.

@@ -1,0 +1,34 @@
+Robert Smith Pane (23) 46 7899
+Email; infogoawikresume,com
+Website : vow, qvikresume,com
+Manual Tester Linkedin: linkedin.com/qwikresume
+Address; 1737 Marstwille Road, Alabama
+SUMMARY
+Provide guidance in establishing policies, processes and prograrns to enable Section 508
+Compliance, Provide oversight and governance to ensure compliance with 508 standards.
+SKILLS
+Knowledge on SQL, Knowledge on Testing,
+WORK EXPERIENCE
+Manual Tester
+ABC Corporation - August 2008 - December 2009
+* Worked under waterfall methodology.
++ Executed Manual and Autornated tests and reported defects by running automated tests,
+* Executed manual tests; reviewed results of all tests and reported anomalies into the defect
+tracking database,
+* Verified the resolution of all defects for an assigned project.
++ Prepared traceability rnatrix to ensure the adequate coverage of the test cases.
+* Prepared required docurnentation for testing signoff by various parties as required by the
+project plans,
+* Assigned, Monitored and Tracked Tasks of Tear Members,
+Manual Tester
+Delta Corporation - 2004 - 2008
+* Manual functional testing of ECARSL.O and 2.0 applications,
++ Understanding of requirements and clarification with the Business Analysts to clarify doubts.
+* Writing and updating test cases for CRs in Test Manager.
++ Testing Oracle back-end using SQL Developer.
++ Database upgrade testing from Oracle 9i to 109,
++ Testing of ECARS1.O which Is a mainframe application.
++ Validating and updating data in the AS400 applications,
+EDUCATION
+Bachelors
+OTH Free Resume Template ss the copyright of Owikresumme com. Usage Gulielines

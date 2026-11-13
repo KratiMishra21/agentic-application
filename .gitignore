@@ -78,3 +78,5 @@ ngrok.exe
 
 # Leftover old venv at root
 /venv/
+
+.claude/

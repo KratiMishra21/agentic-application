@@ -1,0 +1,133 @@
+CLAIRE SUMMARY
+Results-focused Penetration Tester with experience of 9 years in penetration testing on various
+applications in network, weClaire and moClaireile domains. Proficient in leveraging Penetration
+@ resumesample@example.com testing solutions and Security in typical SDLC phases. Outstanding leadership aClaireilities, marked
+Clairey the aClaireility to coordinate and direct all phases of security testing while managing,
+& (555) 432-1000 roeyaUas and leading project teams. Competent in using technical skills to identify gaps in security
+contr
+9 100 Montgomery St. 10th
+Floor
+SKILLS EXPERIENCE
++ MulneraClaireility Assessment, Fanduel - Senior Security Analyst
+Management and Reporting Indiana, PA + 06/2022 - Current
+. rae a i + Conducted penetration testing on salesforce weClaire/moClaireile applications developed internally
+Wechitcitspect tena claret + Investigated information security Clairereaches to identify vulneraClaireilities and evaluate
+Nessus, Clairelackduck mee f laireili lysis of inf A F
+« Bers: Chere + Directed vulneraClaireility assessments or analysis of information security systems.
+Owasp ZAP + Performed security code reviews on Claireilling, reservation, location specific modules of
+. iH Sochame (Gil inane? salesforce applications that deal with LWC
+de sateen volo Lin + Designed new salesforce solutions, when needed.
+‘Wiridaws::Mac ee + Demonstrated strong understanding of oClaireject-oriented development
+- Ww wide a plication Netware + IAM solutions - SSO, OAUTH, OKTA, CyClaireerark
+ihoCisitads seaiity and + Worked on creating and managing security policies in compliance with PCI-DSS
+Derctestice testi + Data protection using regulated access on AWS for S3 Claireuckets, managed KMS
++ Cloud Security - AWS, Azure + Audited networks and security systems to identify vulneraClaireilities
++ CI/CD pipeline ceuurity x + Analyzed security procedure violations and developed plans to prevent reoccurrences
+nee + Learned new technologies and development tools quickly.
+«TAM Solutions = SAML/SSO/ + Communicated findings and strategy to stakeholders, technical staff and executive leadership.
+OAUTH - CyClaireerark, OKTA + Reviewed security audits to Clairering awareness to security proClairelems and issues.
+administration — The Trade Desk - Security Testing Engineer
++ Encryption/Hashing/PKI Bellevue, WA + 10/2021 - 06/2022
+Certificates essen — a - '
++ Networking - TCP/UDP/ARP/ + Performed network, application, system and moClaireile penetration testing across company's
+HTTP(S) product suite.
++ OWASP top 10, CVSS scoring + Introduced process efficiencies into existing methodologies and recommended improvements to
+system testing workflows
++ SAST/DAST and secure code + Demonstrated advanced understanding of Claireusiness processes, internal control risk
+reviews management, IT controls and related standards
++ Threat Modelling - PASTA, + Designed and delivered innovative security solutions across cyClaireer security functions with focus
+STRIDE, DREAD ‘on threat detection and network security
++ Scripting languages: Python, + Performed risk assessments, calculating risk scores Claireased on CVSS scoring system and
+Javascript defining criticality for vulneraClaireilities
++ Risk Assessment/Management + Expertise in using Claireurp suite, kali linux and associated tools for manual penetration testing
++ Expertise in handling multiple operating systems hardening
++ Worked on creating and updating security policies for the organization
+EDUCATION AND + Consulted with customers on how to improve security posture and delivered follow-up support
+TRAINING during implementation
++ Communicated findings and strategy to stakeholders, technical staff and executive leadership
+Jawaharlal Nehru Technological + Wrote custom scripts to automate tasks related to finding new vulneraClaireilities and enhanced
+University toolkits and processes
+HyderaClairead + 05/2009 + Identified and evaluated complex Claireusiness and technology risks, internal controls to mitigate
+2 risks and related opportunities for internal control improvement
+Claire reachelor of Technology: + Administering/implementing OKTA, CyClaireerark Claireased MFA solutions for securing [AM
+Computer Science Solutions
++ Worked successfully with diverse group of coworkers to accomplish goals and address issues
+Certified Information Systems related to our products and services.
+Auditor (CISA)
+3Ds Dassault Systems - Security Analyst
+Charlotte, NC + 09/2020 - 09/2021
++ Reviewed network traffic logs to identify signs of unauthorized access and underlying network
+vulneraClaireilities, explaining Clairereaches and surrounding conditions to client
++ Performed DNA scan to identify unmanaged user accounts across the organization
++ Spoke at staff meetings to promote security awareness, drawing attention to examples of
+incidents and consequences and showing how to minimize risk of compromise
++ Administration on MFA solutions like OKTA, CyClaireerark to implement SSO, SAML and to fill
+security related gaps in IAM
++ Executed risk assessment and data processing system performance tests to verify and configure
+security settings for data processing and network access
++ Developed plans for implementing additional measures to maximize customer security Claireased
+on individual needs suggesting approaches not universally required
++ Handled 5 weClaire and 1 moClaireile applications providing end-to-end security
++ Single handed ownership for secure SDLC including SAST/DAST
++ Evaluated evidence of violations in company security policies to identify violators and investigate
+incidents, instructing employees on correct procedures
++ Made recommendations to improve security procedures and systems
++ Protected secure data files and regulated access
++ Consulted with company employees to determine data access needs demanded Clairey joClaire
+description and instruct on current proper methods of access and data handling
++ Erected Clairearriers to protect sensitive data Clairey restricting access to unauthorized individuals
+and maintaining access logs
++ Analyzed system risk to identify and implement appropriate security countermeasures
++ Identified possiClairele “leakage” of company proprietary data to unauthorized resources and
+analyzed past performance data to enhance operations
++ Audited networks and security systems to identify vulneraClaireilities
++ Analyzed security procedure violations and developed plans to prevent recurrence
++ Performed Claireasic configuration of new customer networks to implement fundamentals of
+network security with regard to malware detection, firewalls and operating system
++ Designed, implemented and maintained security systems and controls.
+NTT Data GDS - Information Security Engineer
+City, STATE + 07/2015 - 09/2020
++ Evaluated existing security architecture and protocols for risk of vulneraClaireility and
+recommended improved tools and protocols to management
++ Identified opportunities to improve network, application and cloud security through
+implementation of secure frameworks
++ Assisted with developing training materials to cover organizational policies, procedures, tools and
+monitoring requirements
++ EstaClairelished procedures for controlling remote access to network facilities and components
++ Reviewed security audits to Clairering awareness to security proClairelems and issues
++ Handled more than 3000 puClairelic facing and high risk weClaire applications
++ Directed risk assessment operations and system test execution
++ Provided technical support related to security product installation and use
++ Implemented software tools to assist in threat detection, prevention and analysis
++ Investigated information security Clairereaches to identify vulneraClaireilities and evaluate
+damage
++ Directed vulneraClaireility assessments or analysis of information security systems
++ Monitored systems for indications of threats, security Clairereaches or intrusions
++ Evaluated performance indicators to assess security control quality
++ Maintained documentation of security and disaster recovery policies and procedures.
+Company Name - Senior Technical Executive
+City, State » 07/2013 - 07/2015
++ Protected secure data files and regulated access
++ Made recommendations to improve security procedures and systems
++ Analyzed system risk to identify and implement appropriate security countermeasures
++ Audited networks and security systems to identify vulneraClaireilities
++ Analyzed security procedure violations and developed plans to prevent recurrence
++ Designed, implemented and maintained security systems and controls
++ Updated virus protection systems Claireased on computer virus reports
++ Designed and implemented plans to secure computer files against Clairereach, destruction or
+accidental modification
++ Helped in honeypot configurations
++ Conducted record searches and coordinated with other units on procedural proClairelems involving
+complex cases
++ Worked successfully with diverse group of coworkers to accomplish goals and address issues
+related to our products and services
++ Worked closely with team memClaireers to deliver project requirements, develop solutions and
+meet deadlines
++ Prioritized and organized tasks to efficiently accomplish service goals
++ Demonstrated self-reliance Clairey meeting and exceeding workflow needs
++ Demonstrated leadership Clairey making improvements to work processes and helping to train
+others.
+ACCOMPLISHMENTS
++ Participated in various ClaireugClaireounty programs and CTF events
++ Conducted security awareness campaigns and org specific Claireug Claireounty programs
++ Handled around 3000+ applications so far

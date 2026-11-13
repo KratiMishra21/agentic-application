@@ -1,0 +1,43 @@
+Robert Smith Phone (123) 436 7899
+Email: info@qwikresurne.com
+Website : wo.qwikresume, com
+Software QA Tester Linkedin: linkedin,com/qwikresurme
+Address; 1737 Marshville Road, Alabarna
+SUMMARY
+Software QA Tester with over 3 years of experience in performing Functionality Testing, Integration
+Testing, Systern Testing, and Regression Testing manually. Strong knowledge of the SDLC, QA
+Testing Process. Experienced in testing Client/Server Web-based and mobile applications.
+Experienced in participating in Entire QA Life Cycle - Designing, Developing and Execution of the
+entire QA Process, Efficient in writing Test Plans and Test Cases based on business requirements
+SKILLS
+Android, Bugzilla, Web, Mobile, QUI, Functionality, Srnoke Acceptance, Regression Testing
+WORK EXPERIENCE
+Software QA Tester
+Infornatrix Global - Septernber 2014 - April 2018
+* Tested the leading independent airport parking directory and reservation network on the
+internet.
++ Prepared the test traceability matrix to confirrn the test coverage and mapped it with the test
+cases.
++ Interacting with the developers and business users to communicate the defects and actively
+participated in replicating the bugs and performed regression testing using jira.
++ Coordinating the acceptance test processes and documenting and addressing all the issues
+during the process,
++ Interacting with the development configuration and operations team to ensure the quality of
+software to user expectations.
++ Verifying the Integration of various components In'the application and executed end-to-end
+testing,
++ Participating in release review/requirement analysis and design review meetings,
+Sr QA Tester
+ABC Corp - 2012 - 2014
+» Created and maintained automation suites using testcomplete scripts to increase efficiency,
+and allow for mare tie spent on manual exploratory testing.
+* Found, researched and reported the bugs in jira/Hansoft,
+* Wrote, maintained and executed the Test Cases as necessary,
++ Prioritized, assigned and delegated the tasks ta QA testers on a daily basis,
++ Wacked the daily/weekly progress of projects to ensure releases are on schedule,
++ Gathered and reported the test metrics.
+* Clearly communicated the overall health of the product to key stakeholders via status
+updates.
+EDUCATION
+MA in Financial Management - (Moscow University For Industry And Finance - Moscow, RU )
+© This Eree Realime Template ts the copyright of Qwikresume.com. Usage Giileelines

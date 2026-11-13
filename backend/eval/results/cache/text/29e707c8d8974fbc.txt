@@ -1,0 +1,52 @@
+Cameron Bond
+SENIOR TEST ENGINEER
+Dd a 9 in
+info@resumekraft.com +1-202-555-0114 Chicago, Illinois, US_—_linkedin.com/in/cameron
+Skills Professional Summary
+© Operating System : Linux, Self-driven software test engineer with 3.5 years of experience in an agile
+Windows 7/10 development environment in Manual, Automation and Regression testing
+® Languages Known : TCL, of networking devices; switches & routers.
+Python, Basics of C Possess good knowledge in Protocols like STP, RIP, OSPF, MPLS, DHCP, VLAN, TCP
+& 4G LTE architecture
+* Protgeon Rhawens iy Sant Automated testcases in TCL and Python
+STP, DHCP
+® Tools : Jenkins, Jira, Seibel, .
+Usage of GIT-GERRIT Projects
+© Traffic Generator : IX Network Rccaniure
+Senior Test Engineer Mar 2078 - Mar 2020
+Experience © Ericsson is a multinational networking and telecommunications company
+which offers services, software and infrastructure in information and
+Senior Test Engineer communications technology for telecommunications operators, traditional
+Tata Technologies telecommunications and Internet Protocol (IP) networking equipment, mobile
+Sep 2016 - Mar 2020 and fixed broadband, cable television, IPTV, and an extensive services
+Worked with two major telecom operation.
+Clients earning accolades for ® Worked on testing the software for the Ericsson Router used in the 4G LTE
+providing best test results Environment.
+© Testing the Fabric Access Processor Alarm for excess traffic and migration of
+static to dynamic context id in Inter-chassis Redundancy scenario.
+Languages . : ’ Bi x
+Configuration of ACLs and BFD for the device under test which is simulated
+English e@@ee0e0e with SGW and PGW functionality of 4 LTE environment.
+© Simulating traffic end-to-end using IX network (which has OSPF and BGP for
+aii saieeiemeahed routing and GTP for encapsulation) and testing device under test for proper
+Arabic @@eeoo communication with no loss of data.
+© Modification of Perl/Python scripts according to requirement in ARTS
+rm framework and Committing the script using Git-Gerrit review process
+Education © Involved in testing for System Integration and System Verification cycles and
+B.E - Electronics & Performing Regression for many releases to the different customers.
+Communication Engineering © Reporting Critical release blocker bugs, extending support for the fix and
+NewYork.Engineering College closure of the same
+Sep eUle- May eis : Alcatel Lucent OS
+Graduated 10 2016 in First Project Engineer Dec 2076 - Feb 2018
+class with Destinction : 8.5 CGPA ¢ Alcatel-Lucent Enterprise offers communications, networking, and cloud
+solutions; and applications and unified communications, campus access
+Certification switches, campus LAN core switches, data center switches, phones and
+software clients, routers, security and BYOD network services, wireless
+Principles of Modern CDMA/ products for small and medium businesses.
+MIMO/ OFDM Wireless ® Worked on testing the software developed on the core and edge switches.
+Communications ® Bringing up test environment on L2/L3 switches with initial configuration
+NPTEL 2075-09-06 & performing sanity checks.
+© Automation of Customer TCs in TCL scipting language on MATI tool and
+performing Regression.
+® Manual testing of Delayed bootup feature in Power over Ethernet in CLI,
+Webview and SNMP

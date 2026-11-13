@@ -1,0 +1,34 @@
+R Lt Lt
+enato Dietrich
+81118 Cummings Inlet, Houston, TX
+PHONE
++1 (555) 609 1782
+EXPERIENCE EDUCATION
+Emard-Aufderhar Columbus College of Art and Design
+Houston, TX // Director of Data Science // 11/2018 — present Bachelor's in Computer Science
+e Experience in building and growing teams and providing
+mentorship to junior team members
+e Familiar with physiological data from wearables devices, SKILLS
+data from cognitive and behavioral assessments, and
+medical data from Electronic Medical Record data (i.e., ¢ Familiarity with machine learning fundamentals
+chronic pain, aging and Alzheimer's disease, heart failure, (clustering, regression, etc)
+addiction) ¢ Undergraduate or graduate in an Engineering,
+¢ Knowledge of open-source tools such as Elasticsearch, Mathematics, Physics, or Computer Science
+Kibana e Experience managing a Data Science Team
+e Experience in the analysis of both structured and ¢ Ateacher of technology and business in a team setting
+unstructured data ¢ Serve as an expert throughout the full DS product
+e Strong relational database skills - SQL, stored procedure lifecycle, from inception to delivery and ongoing
+development and a knowledge of database development monitoring
+e Advanced level understanding of machine learning
+Witting, Lesch and Kiehn fundamentals and model development principles
+Houston, TX // Data Science // 01/2013 — 08/2018 (Generalization, Bias-Variance Tradeoff, GLMs, NLMs,
+e Leveraging and sharing the latest machine and deep etc.)
+learning techniques to challenge the current practices
+across the business units
+e Developing and implementing our Innovation Program
+for New Technologies across our Business Units
+e Enhancing and maintaining our communication channels
+for New Technologies
+e Researching for new technologies for business solutions
+e Developing the Citizen Data Science program content to
+train & mentor our subject matter experts

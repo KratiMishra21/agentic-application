@@ -1,0 +1,49 @@
+Kevin Brandon
+DATA SCIENTIST %
+Summary Contact
+Data Scientist familiar with gathering, cleaning and organizing data for use by & info@resumekraft.com
+technical and non-technical personnel. Advanced understanding of statistical, 6) 202-555-0120
+algebraic and other analytical techniques. Highly organized, motivated and Chi illinois, US
+diligent with significant background in analytics. Q Chicago, Illinois,
+fim linkedin.com/resumekraft
+Experience
+Software
+Research Assistant
+University of Newyork Sep 2019 - Present Tableau eeee0
+e Developed and lead Arduino projects based on C++. Minitab eeee3e
+e Lectured on C++ to approximately 200 students. Microsoft Office @@@@@
+e Assisted faculty with in-depth data research in both lab and office R Studio eeeee@
+environments. Visual Studio eeeee@
+e Used Excel to enter data into project database and provided updates on
+weekly basis. :
+- Technical
+e Validated incoming data to check information accuracy and integrity while
+independently locating and correcting concerns. R eeee@
+Lead Data Analyst, Web Developer, and Communications Liaison SQL @ee0oo
+Bank of America Sep 2018 - Oct 2019 Python @eee0
+e Analyzed demographics of students at Dearborn and keynote speakers to C++ eceee0e
+optimize Ul.
+e Tested websites and performed troubleshooting prior to deployment. Education
+Data Analyst and Business Intern
+ExxonMobil Jun 2017- Aug 2017 Data Science
+e Analyzed different aspects in Blockchain to incorporate parking availability San Jose State University
+for the citizens of Detroit aii emis
+; e¢ Member of SWE
+e Planned and conceived computer systems using information engineering, * Dean's List Winter and Fall
+data modeling and structured analysis. 2019
+° Expedited industry-wide recognition, company awareness, and valuable * Coursework in Computational
+insights for Detroit ;
+Analytics, Data
+e Used programming capabilities in PHP, SQL and JavaScript and other Analytics/Management and
+libraries as needed. Algorithms and Design
+e Researched new technologies, software packages and hardware products
+for use in website projects. . A
+eee Certification
+e Applied knowledge of data modeling and statistical analysis to note trends
+and draw conclusions. Data Science in Python
+2019-07-19
+Projects Llamasoft Data Management
+2019-05-13
+Mass Shootings Model
+e Formulated data regression analysis of the relationships between 5
+factors of the offender and 60 years of mass shooting data

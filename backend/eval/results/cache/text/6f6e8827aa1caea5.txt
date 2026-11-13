@@ -1,0 +1,46 @@
+Testing Engineer
+& (928) @ taylor_foster37@gmail.com
+@ last-beck.info 9 West Gardner, Maldives
+Experienced Testing Engineer with a strong background in Security is not a product, but a
+embedded security testing. Proven ability to lead and perform process.
+advanced security testing engagements for connected car
+systems. Skilled in analyzing security requirements,
+generating test specifications, and identifying implementation
+flaws. Proficient in C, C++, Python, and reverse engineering STRENGTHS
+tools. Bachelor's degree in Electrical Engineering. Passionate 9) Analytical Thinking
+about contributing to Toyota's cybersecurity posture and ; a
+staying up to date on new attack vectors and vulnerabilities. sa ec ies a thinking
+Excellent communication skills and ability to work in individual Gor etin and mitigation of complex
+and group settings. Committed to ensuring secure automotive security vulnerabilities in embedded
+technology. systems.
+4 Effective Communication
+EXPERIENCE Excellent verbal and written
+_ communication skills, effectively
+H ; ; conveying complex technical findings
+Embedded Security Testing Engineer and remediation guidance to technical
+Toyota and non-technical stakeholders.
+@8 2022- Ongoing 9 Plano, TX
+Led and performed advanced security testing engagements for current "Z Leadership
+and forward-model systems in Toyota's Connected Car ecosystem. Proven ieadership:abliities throudh the
+Analyzed security requirements, generated test specifications, and suiccasstul epartiatias ind meetin of
+executed security tests to ensure implementation sufficiency. socuritytastinalartaaementetand the
+Conducted pen testing and reverse engineering against embedded veaiesi ot ie com niBTGBErs
+hardware and firmware, resulting in the identification of implementation Sor} .
+flaws. Communicated complex technical findings and provided
+remediation guidance to technical and non-technical staff.
+* Analyzed security requirements specifications and generated
+corresponding test specifications for various products during the
+design phase.
+* Led and performed execution of security test specifications during
+the verification phase, ensuring the implementation of specified
+security requirements.
+* Conducted pen testing and reverse engineering against embedded
+hardware and firmware, identifying implementation flaws and
+providing remediation guidance.
+* Communicated complex technical findings and recommendations
+effectively to technical and non-technical staff.
+* Contributed to research on new attack vectors, vulnerabilities, and
+exploitation techniques in the automotive industry.
+* Participated in technology security design reviews, efficiently
+communicating potential issues and risks.
+www.enhancv.com Powered by (CX? Enhancyu

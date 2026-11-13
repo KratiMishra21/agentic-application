@@ -1,0 +1,41 @@
+Qa Manual Tester Phone: (123) 456 78 99
+Email: Info@qwikresurne.com
+Website: www.quikre sume.corm
+ROBERT SMITH Linked
+linkedin.com/qwikresurne
+Address: 1737 Marshville Road,
+Alabama,
+Objective
+‘Over 4+ years of hands-on experience in Manual, Automation and Acceptance Testing Experience
+working with a QA/QE/Test Automation tearn, Strong Functional, Automation, and other testing
+experience,
+Skills
+MS Word, Knowledge on testing.
+Work Experience
+Qa Manual Tester
+ABC Corporation - january 2011 - December 2011
++ Experienced with CDN, ESB Layer, Maven, and related technologies.
+* Experienced working in Agile Development environment,
++ Executed User Acceptance Testing.
++ Developed test plans, scenarios, and test cases which will exercise the business, functional,
+and technical requirernents of the system.
+* Developed test data for use in executing the QA phase of the SDLC,
++ Identified and loged technical and functional software defects,
++ Kept up to date with standards and requirements of software quality assurance as stipulated
+by software testing authorities,
+Qa Manual Tester
+Delta Corporation - 2009 - 2011
++ Responsibilities Analyzed and reviewed system requirement specifications and functional
+specifications of the application and developed system test plans.
+* Maintained and updated test plans, test cases, test environment, and testing software
+through test life cycle.
+* Worked with Users and Business Analysts to define and design test scenarios and test data,
+* Developed Test Scenarios with Test Data to support Test Objectives.
++ Managed entire quality assurance process in Quality Center including maintaining test cases,
+test execution, and defect tracking.
+* Developed and executed the test scripts with Selenium and java,
++ Worked with Synchronization points and Database checkpoints in testing web application,
+Education
+BS
+© This Free Resume Template is the copyright of Qwikresume.com. Usage
+Guidelines

@@ -1,0 +1,35 @@
+79608 Cliff Lights, Los Angeles, CA
++1 (555) 412 9591
+EXPERIENCE EDUCATION
+WUNSCH, STARK AND BAUMBACH RHODE ISLAND SCHOOL OF DESIGN
+Phoenix, AZ | Director of Data Science 07/2018 — present Bachelor's in Computer Science
+e Manage, mentor and motivate direct reports across all levels to
+encourage their professional development while providing daily
+supervision and guidance
+e Experience in marketing mix modelling and optimization SKILLS
+e Experience with software languages (Python, R, SAS)
+* Experience with SQL and relational databases, query authoring (SQL) * Knowledge of data science, data mining, machine
+and tuning working familiarity with a variety of databases including learning and statistics
+Hadoop/Hive e Understanding of different development methodologies
+* Comfortable with cloud-based platforms (AWS, Azure, Google) + High-end knowledge of data science, data mining,
+¢ Manage all phases of full life-cycle implementation projects, including machine learning and statistics
+blueprinting, design, development, testing, deployment and support ¢ Knowledge of R and R plotting and/or Python matplotlib,
+* Identify and remove obstacles, mitigate risks for flawless execution and Scikit, Julia, Spark, Shark, Map-Reduce, Hadoop, Hive,
+solution delivery Pig
++ Ensure consistent definitions and metrics across the organization + Experience working with open source technologies and
+communities for innovative
+e Graduate student in Epidemiology, Biomedical
+ROGAHN-TORP Engineering program or related field enrolled in the Fall
+Phoenix, AZ | Data Science 01/2015 - 05/2018 Semester after completing the internship
+e Experience in conducting analyses to drive business impact ¢ Interacts with other departments as directed to complete
+e Experience with statistical analysis and packages such as scikit-learn, assigned tasks
+spaCy, NumPy ¢ Demonstrates strong proficiency in verbal and written
+e Good understanding of Docker and Kubernetes communication
+e Previous analytics experience at an Agency or in Retail
+e Experience in leveraging best practices in advanced analytics
+e High level of proficiency with statistical and database concepts
+e Knowledge of ad serving tools and multi-touch attribution
+e Experience with visualization tools such as Tableau, Power BI or
+QlikView
+e Outstanding communication skills with significant experience working
+closely with executive leadership

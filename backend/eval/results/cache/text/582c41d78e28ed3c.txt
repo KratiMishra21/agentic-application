@@ -1,0 +1,47 @@
+@ darcey.woosley@gmail.com Profile
+%. (821) 772-1081 Software Tester with 1 year of experience in efficiently identifying, documenting,
+9 123 Desert Sun Rd, and resolving software defects through the application of meticulous testing
+Albuquerque, NM 87123 methodologies. Proficient in various testing approaches, including functional,
+regression, and compatibility testing, with expertise in both manual and automated
+- testing tools. Strong analytical and problem-solving skills, coupled with excellent
+Education communication abilities, make for effective collaboration with cross-functional
+Bachelor of Science in teams in ensuring high-quality product delivery.
+Software Engineering at New
+Mexico State University, Las 7
+Cruces, NM Employment History
+Sep 2018 - May 2022 Senior Software Tester at Descartes Labs, NM
+Relevant Coursework: Software Mar 2023 - Present
+Development, Data Structures, * Successfully identified and resolved over 500 critical software defects within
+Algorithms, Computer the first year, leading to a 40% reduction in customer-reported issues and a 30%
+Networks, Operating Systems, increase in overall product stability.
+Database Management, Web * Streamlined the testing process by implementing automated testing tools and
+Technologies, Mobile Application frameworks, resulting in a 35% decrease in testing time and a 25% increase in
+Development, Artificial test coverage.
+Intelligence, Cybersecurity, and * Led a team of 5 junior testers, providing mentorship and guidance, which
+Software Project Management. contributed to an overall 20% improvement in team efficiency and a 15%
+reduction in software release delays.
+* Collaborated with cross-functional teams to successfully launch three major
+Links product updates, resulting in a 50% increase in customer satisfaction ratings
+inkedic injdarcevwoosle and a 30% increase in new client acquisitions.
+Junior Software Tester at Rural Sourcing, NM
+Sep 2022 - Jan 2023
+Skills * Successfully executed over 500 test cases in a six-month period, resulting ina
+Selenium 95% defect detection rate and contributing to the successful launch of three
+ee’ major software projects for clients.
+JUnit * Streamlined the testing process by creating and implementing an automated
+ee testing framework, reducing manual testing efforts by 40% and increasing
+TestNG overall team efficiency.
+"oC * Identified and reported over 300 critical bugs and issues, leading to a
+LoadRunner 30% improvement in software quality and significantly reducing post-release
+——— maintenance costs for clients.
+JIRA * Collaborated with cross-functional teams to develop comprehensive test plans
+——————— and strategies, ensuring thorough coverage of all product requirements and
+Appium leading to a 20% decrease in product release delays.
+Jenkins
+a EES Certificates
+ISTQB Certified Tester
+Languages Sep 2021
+English Certified Agile Tester (CAT)
+—_—_—_—_—_——— Jul 2020
+Portuguese
+Memberships

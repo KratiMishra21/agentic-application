@@ -1,0 +1,46 @@
+Zena Lefaive
+QA Tester
+® zena.lefaive@gmail.com Profile
+% (438) 202-7621 Diligent QA Tester with 1 year of experience in ensuring software quality through
+9 123 Main St, Fargo, ND 58102 meticulous testing and analysis. Proficient in creating detailed test plans, executing
+test cases, and documenting results to optimize product performance. Adept at
+. collaborating with cross-functional teams and utilizing excellent communication
+Education skills to identify and resolve issues. Committed to enhancing user experiences and
+Bachelor of Science in consistently meeting project deadlines.
+Software Quality Assurance
+at North Dakota State :
+Employment Histor
+University, Fargo, ND Piey y
+Sep 2017 - May 2022 QA Tester at QA Technologies Inc., ND
+Relevant Coursework: Software Apr 2023 - Present
+Engineering, Programming + Identified and reported over 500 software defects within a year, resulting in a
+Languages, Data Structures, 25% reduction in post-release issues for clients of QA Technologies Inc., ND.
+Algorithms, Operating Systems, * Streamlined testing processes by implementing automated testing tools,
+Database Management, leading to a 40% decrease in manual testing efforts and a 15% increase in
+Computer Networks, Web overall testing efficiency.
+Development, System Design, * Collaborated with cross-functional teams to improve product quality, which
+Quality Assurance and Testing, led to a 30% reduction in customer complaints and increased customer
+Project Management, and Agile satisfaction ratings by 20%.
+Methodologies. Associate QA Tester at Onsharp Inc., ND
+Sep 2022 - Mar 2023
+Link * Successfully identified and reported over 150 critical software bugs within
+Inks the first six months of employment, resulting in a 25% reduction in
+inkedin.com/in/zenalefaive customer-reported issues and a 20% increase in overall product stability.
+* Streamlined the QA testing process by creating and implementing a
+comprehensive test plan template, reducing the average time spent on test
+Skills plan creation by 40% and increasing test coverage by 30%.
+Selenium * Collaborated with a team of developers and QA testers to reduce the average
+eS bug-fix turnaround time from 72 hours to 48 hours, improving the overall
+JIRA efficiency of the development cycle by 33%,
+rs * Played a key role in the successful launch of three major software releases
+TestNG by rigorously testing all features, ensuring a 99% defect-free product and
+—_—_—_—_—_— contributing to a 15% increase in company revenue.
+Jenkins
+Appium Certificates
+ISTQB Certified Tester
+LoadRunner Feb 2022
+Postman Certified Agile Tester (CAT)
+ee Mar 2020
+Languages Memberships
+English International Software Testing Qualifications Board (ISTQB)
+Arabic Association for Software Testing (AST)

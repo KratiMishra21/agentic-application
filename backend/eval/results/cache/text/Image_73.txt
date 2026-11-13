@@ -1,0 +1,38 @@
+8854 Mitchell Neck,
+S O N A New York, NY
+M AY E RT +1 (555) 472 1790
+EXPERIENCE EDUCATION
+HarberlInc 06/2020 - present Kent State University
+Detroit, MI Director of Data Science Bachelor's in Computer Science
+e Experience with formal research processes and being a part of
+a research-oriented group
+e Superior knowledge of statistical and analytical methodology
+and tools
+e Abackground in big data ecosystems SKILLS
+e Knowledge of AWS Data Lake services, neural networks, and
+experimentation methodologies
+¢ Demonstrated experience conceiving, building and leading * Solid coding skills and proficient with
+successful analytics programs utilizing key technologies (e.g., at least one programming language
+ML/Al) within healthcare organizations (C++, Java, Python, Scala etc.)
+e Results-oriented leader with a proven track record of leading a * Proficiency and experience with several
+data transformation initiative modeling techniques such as
+e AB testing and experimental design processes generalized linear models, decision
+e Advanced knowledge and experience with best in class data trees, ensemble learning, regularized
+strategy design models (ridge/lasso/nets), clustering or
+neural networks
+e Fast learner who is data-driven and
+Hodkiewicz-Witting 09/2017 - 04/2020 outcome-focused
+Detroit, MI Data Science ¢ Coding skills (preferrably
+Python/Pyspark)
+e Determine perceived and commercial value, cost of Big data frameworks and pipelines
+development resources (duration, tools) and prioritise e Interactive data visualization
+effectively ¢ Data and signal processing (eg, time
+e Support rapid prototyping of tools to demonstrate value series modeling)
+¢ Scikit-learn, pandas, psycopg2, pytorch, tensorflow e Background in networking / wireless
+* Dask, joblib, Apache Airflow communication / network protocols /
+e Docker images, kubernetes WiFi
+e PyCharm, Visual Studio Code ¢ Comfortable with setting up
+¢ Logging, pytest experimental test beds
+e Hands-on data science manager who can lead and conduct ¢ Familiarity with Digital Signal
+deep-dive analyses to identify the needs and priorities of the Processing
+business

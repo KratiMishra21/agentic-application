@@ -1,0 +1,71 @@
+CLAI RE PROFESSIONAL SUMMARY
+—_— A competent, Experienced Associate with over 10+ years of process-oriented IT professional
+experience. Excellent reputation for resolving problems and improving customer satisfaction. Adept
+@ resumesample@example.com in, develop end-to-end lifecycle of software development and testing. Excellent leadership and
+communication skills with flexibility and ability to quickly ramp up in any given domain or technology.
+& (555) 432-1000 Motivated and dedicated Software Test Engineer.
+9 Montgomery Street, San
+Francisco, CA 94105
+SKILLS WORK HISTORY
++ Automation Tools and The Hertz Corporation - Quality Assurance Testing Analyst
+knowledge: Selenium, UFT/ Newark, DE + 07/2017 - Current
+. er monitoring and + Test Automation of UI and Web Services.
+Reporting: Rall 8 + Working experience in current technologies like Git, Selenium, Agile Methodologies, QTP/UFT.
+pal eee | + Expertise in creating automation scripts Using Selenium Web Driver, REST Assured API with Java
+C Scripting languages: Java, VB and TestNG.
+. athe Hee He ee atlas + Active Participation in test design and test systems architecture review, proposals and discuss
+Ginkse ree sl solutions to system and product changes related to specific domain.
+Cont eS Mai neni + Regular interaction with Product Manager & Engineers to design test plans and automated tests for
+Tool: ro Seco: AL CIGD new and changing features.
+. va ae la ee i HTML, XML + Expertise in maintaining and adding new features to Framework for QTP and Selenium.
+~ Build eae edie sare + Developed VBA tool for test data generator.
+= ween pedeetees da Carder + Used business requirements to create test plans.
+framework + Reported defects to developers and escalated critical issues.
++ Rest API Testing . Reproduced defects, troubleshot unintended results and maintained error logs.
+ScGaeneiston + Worked with java selenium to plan and run automated test scripts.
+, Svea + Conducted in-line testing and evaluated resulting measurements to identify variances in output
+- Analyze Test Results using current production methods and compare against application-specific tolerances.
+& (Gosseesi eet ReneS + Operated under Agile and Scrum frameworks to complete releases every 2 Weeks and well-
+= pecan organized sprints.
+y Bare + Tracked, prioritized and organized defects with Rally, working with development team to facilitate
+2 Testing timely corrections.
+S eiereation + Collaborated with developers and product owners to stay current on product features and intended
+5 been functionality.
+Web User Ves ites + Reduced overall testing hours 100% by writing and optimizing automation test scripts in VBA Macro.
++ Ability To Work inde} st + Utilized Agile software development methods to increase team efficiency by 60%.
+= ‘Tas Mancicinsat Sha + Creating Automated Script to Update and Test customer complex Data and Executing Script to
+Pre via Skills update customer data in production Environment.
+ng + Authored integration tests using Cl/CD jenkins pipeline.
+Cognizant Technology Solutions India Pvt Ltd - Associate
+EDUCATION City, STATE + 05/2011 - 07/2017
+Kalpataru Institute of Technology + Automate and regression existing SD related functionalities in SAP system to sign off platform up
+Tiptur - 06/2010 gradation.
+. + Getting habituated to QTP Automation Framework.
+onuaeticl Lua rag: + Getting complete knowledge of applications in Autodesk Landscape.
+aatored 10 tik g a + Execution of System Integrity Test Cases and reporting results.
+y edie SMe eel tia + Started Automating different applications with QTP like Siebel, Siebel-UCM, SAP, Salesforce,
+Technology stream ; Dataheces.
+y eae ee + Licensing, Product testing for single and multiple users.
+2 ve , + Regression Test of Network Licensing mode (single, distributed& redundant) of Flex as per test
+PORES SE cases and test matrix provided by Autodesk.
++ Test design also tests compatibility, enhancements and fixes with current functionality, also this
+test design will ensure that tested version functions properly on most widely used Network
+CERTIFICATIONS operating system software.
++ Python PCEP Certification from . ae accurate and efficient test scripts to manage automated testing of certain products and
+Eyton Ireutute: + Installed and configured software applications and tested solutions for functionality.
++ Assessed software bugs and compiled findings along with suggested resolutions for development
+team members.
++ Underwent Induction and training programs in field of software testing and software development
+life cycle at cognizant academy.
++ Star of month from Cognizant for outstanding contribution in accomplishing objective for project.
++ Innovation Idea champ for contributing innovation ideas and implementing same.
++ Cognizant Academy.
++ Reviewed code for accuracy and ran tests for quality assurance.
++ Worked closely with clients to establish specifications and system designs.
++ Maintained existing applications and designed and delivered new applications.
++ Performed regression and system-level testing to verify software quality and function prior to
+release.
++ Managed over converting 30 test scenarios to automated test cases per day.
+ACCOMPLISHMENTS
++ Used Microsoft Excel to develop live tracking work efforts.
++ VBA Macro Creation for test data generation without manual intervention.

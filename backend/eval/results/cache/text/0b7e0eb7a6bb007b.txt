@@ -1,0 +1,38 @@
+QA Tester
+Accomplished QA tester with 4+ years of experience. Skilled in manual and automated testing and creating test plans. Seeking to exceed
+Amazon's high standard for Android-based testing. At HollyRocket, Inc., created 200+ test plans and helped increase testing efficiency by
+31%.
+Personal Info Experience
+Phone 2016-03 - QA Tester
+269-587-3440 2020-06 HollyRocket, Inc., Lansing, MI
+E-mail * Developed 200+ test plans and test cases, including performance test
+maryzuchimoto@gmail.com plans and security test plans.
+Linkedin * Assisted lead QA tester with creation of master test plan. Wrote 40% of
+linkedin.com/in/maryzuchimoto final masterplan:
+* Reviewed ~100 user interfaces for functionality and adherence to design
+Skills guidelines.
+* Executed test cases across 15+ functional product areas, beating team
+test plans & cases eeeee efficiency averages by 20% against work-completion deadlines.
+selenium eeee0 * Drafted testing reports, reducing data to key insights that helped increase
+team efficiency by 31%.
+automated & @eee0 ci - .
+- * Collaborated with 6 software development engineers to build a deep
+manual testing = - z .
+understanding of features and architecture prior to testing.
+interpersonal skills eeeeo -
+2015-06 - Programming Intern
+communication eeee@0 2015-12 AljanaTech, MI
+teamwork eeeee * Created six product test plans that were put in use by the QA team.
+efficiency ece0ee0 * Performed manual tests on 15 client software projects.
+* Used Java and Python to write testing automation code for 2 key projects.
+Education
+2016-06 Calvin University
+BS in Computer Science
+* Active member, Student Programming Association
+* Recipient, John. W. Dodson scholarship for excellence in coding
+Additional Achievements
+Active member, ASTQB
+Wrote article on QA testing published on TechCrunch
+Certificates
+Certified Tester Foundation level (CTFL) — ASTQB
+CP-SAT Certified Professional Selenium Automation Testing
