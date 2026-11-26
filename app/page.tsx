@@ -99,7 +99,7 @@ export default function Home() {
       <section className="space-y-4">
         <div className="text-center">
           <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">The pipeline</p>
-          <h2 className="mt-1 text-2xl font-semibold text-foreground">How HireAI works</h2>
+          <h2 className="mt-1 text-2xl font-semibold text-foreground">How HireMind works</h2>
         </div>
 
         <div className="grid gap-4 md:grid-cols-4">

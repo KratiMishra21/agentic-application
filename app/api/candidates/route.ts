@@ -46,7 +46,9 @@ export async function GET() {
       resume_path: string | null;
       job_id: string;
       match_score: number | null;
-      jobs?: { title?: string | null } | null;
+      call_summary?: string | null;
+      // Supabase may return the joined job as one object or as a one-element array.
+      jobs?: { title?: string | null } | { title?: string | null }[] | null;
     }) => ({
       id: candidate.id,
       name: candidate.name,
@@ -58,7 +60,7 @@ export async function GET() {
       job_id: candidate.job_id,
       match_score: candidate.match_score ?? null,
       call_summary: candidate.call_summary ?? null,
-      job_title: candidate.jobs?.title ?? null,
+      job_title: (Array.isArray(candidate.jobs) ? candidate.jobs[0]?.title : candidate.jobs?.title) ?? null,
     }));
 
     return NextResponse.json(candidates);
@@ -72,9 +74,6 @@ export async function GET() {
 
 export async function POST(request: Request) {
   try {
-    const uploadsDir = join(process.cwd(), 'public/uploads/resumes');
-    mkdirSync(uploadsDir, { recursive: true });
-
     const formData = await request.formData();
 
     const name = String(formData.get('name') ?? formData.get('fullName') ?? '').trim();
@@ -104,13 +103,28 @@ export async function POST(request: Request) {
     const timestamp = Date.now();
     const safeName = sanitizeName(name);
     const fileName = `${timestamp}_${safeName || 'candidate'}.pdf`;
-    const destinationPath = join(uploadsDir, fileName);
-    const publicPath = `/uploads/resumes/${fileName}`;
-
     const bytes = Buffer.from(await resumeFile.arrayBuffer());
-    writeFileSync(destinationPath, bytes);
-
     const supabase = getSupabaseClient();
+
+    // Deployed: store the resume in Supabase Storage (the website and the backend run on
+    // different machines). Local: keep saving to public/uploads/resumes as before.
+    const resumeBucket = process.env.SUPABASE_RESUME_BUCKET;
+    let publicPath: string;
+    if (resumeBucket) {
+      const { error: uploadError } = await supabase.storage
+        .from(resumeBucket)
+        .upload(fileName, bytes, { contentType: 'application/pdf', upsert: false });
+      if (uploadError) {
+        return NextResponse.json({ error: `Resume upload failed: ${uploadError.message}` }, { status: 500 });
+      }
+      publicPath = supabase.storage.from(resumeBucket).getPublicUrl(fileName).data.publicUrl;
+    } else {
+      const uploadsDir = join(process.cwd(), 'public/uploads/resumes');
+      mkdirSync(uploadsDir, { recursive: true });
+      writeFileSync(join(uploadsDir, fileName), bytes);
+      publicPath = `/uploads/resumes/${fileName}`;
+    }
+
     const { data, error } = await supabase
       .from('candidates')
       .insert([

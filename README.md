@@ -1,4 +1,4 @@
-# HireAI — Agentic HR Screening System
+# HireMind — Agentic HR Screening System
 
 An end-to-end AI-powered recruitment platform that automates candidate screening, resume shortlisting, and initial HR interviews using agentic AI.
 

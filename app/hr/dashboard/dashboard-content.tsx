@@ -26,6 +26,11 @@ const statusStyles: Record<string, string> = {
   rejected: 'border-red-500/30 bg-red-500/10 text-red-600 dark:text-red-400',
   interviewed: 'border-primary/30 bg-primary/10 text-primary',
   call_initiated: 'border-blue-500/30 bg-blue-500/10 text-blue-600 dark:text-blue-400',
+  calling: 'border-blue-500/30 bg-blue-500/10 text-blue-600 dark:text-blue-400',
+  // Calls the system could not decide safely (unclear answers, missing budget,
+  // hang-ups, failures) are handed to a person instead of being auto-scored.
+  pending_human_review: 'border-amber-500/40 bg-amber-500/10 text-amber-700 dark:text-amber-400',
+  consent_declined: 'border-muted-foreground/30 bg-muted text-muted-foreground',
   unreachable: 'border-orange-500/30 bg-orange-500/10 text-orange-600 dark:text-orange-400',
   error: 'border-red-500/30 bg-red-500/10 text-red-500',
 };
@@ -61,9 +66,10 @@ export default function DashboardContent() {
     setIsShortlisting(true);
     setShortlistMessage('');
     try {
+      const backendUrl = (process.env.NEXT_PUBLIC_BACKEND_URL || 'http://localhost:8000').replace(/\/+$/, '');
       const url = jobId
-        ? `http://localhost:8000/shortlist?job_id=${jobId}`
-        : 'http://localhost:8000/shortlist';
+        ? `${backendUrl}/shortlist?job_id=${encodeURIComponent(jobId)}`
+        : `${backendUrl}/shortlist`;
       const response = await fetch(url, { method: 'POST' });
       const data = await response.json();
       if (data.status === 'success') {
@@ -257,7 +263,7 @@ export default function DashboardContent() {
                         <td className="px-4 py-4 text-muted-foreground">{candidate.job_title || 'General'}</td>
                         <td className="px-4 py-4">
                           <span className={`inline-flex rounded-full border px-2.5 py-1 text-xs font-semibold capitalize ${statusStyles[candidate.status] || statusStyles.pending}`}>
-                            {candidate.status.replace('_', ' ')}
+                            {candidate.status.replace(/_/g, ' ')}
                           </span>
                         </td>
                         <td className="px-4 py-4">

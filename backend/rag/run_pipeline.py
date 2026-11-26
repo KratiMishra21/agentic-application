@@ -14,9 +14,13 @@ from embeddings import (
     max_similarity_to_chunks,
 )
 from shortlist import get_llm_verdict, SIMILARITY_THRESHOLD
+from redact import redact_identity
+
+REDACT_IDENTITY = os.getenv("REDACT_IDENTITY", "on").lower() != "off"
+from telemetry import stage
 
 def fetch_candidates(job_id: str | None = None):
-    query = supabase.table("candidates").select("id, job_id, resume_path")
+    query = supabase.table("candidates").select("id, job_id, resume_path, name")
     
     if job_id:
         query = query.eq("job_id", job_id)
@@ -81,11 +85,17 @@ def process_candidate(candidate: dict, job_cache: dict):
         return
 
     # 1. Text extraction
-    resume_text = extract_text_from_pdf(resume_path)
+    with stage("extract_text", candidate_id=candidate_id):
+        resume_text = extract_text_from_pdf(resume_path)
     if not resume_text:
         print(f"[run_pipeline] No text extracted for candidate {candidate_id}, skipping.")
         update_candidate(candidate_id, 0.0, "error")
         return
+
+    # 1b. Remove the candidate's name and gendered pronouns from the copy used for
+    # scoring, so the score and the LLM verdict cannot depend on them (rag/redact.py).
+    if REDACT_IDENTITY:
+        resume_text = redact_identity(resume_text, candidate.get("name"))
 
     # 2. Fetch / cache job description
     if job_id not in job_cache:
@@ -104,31 +114,36 @@ def process_candidate(candidate: dict, job_cache: dict):
         return
 
     # 2b. Embedding generation
-    upsert_job_embedding(job_id, jd_text, metadata={"title": job.get("title", "")})
-    jd_embedding = embed_text(jd_text)
+    with stage("embed_jd", candidate_id=candidate_id):
+        upsert_job_embedding(job_id, jd_text, metadata={"title": job.get("title", "")})
+        jd_embedding = embed_text(jd_text)
 
     # Chunk + embed resume (by section), store in ChromaDB
-    upsert_resume_chunks(candidate_id, resume_text, metadata={"job_id": str(job_id)})
-    chunk_records = get_resume_chunk_embeddings(candidate_id)
+    with stage("chunk_embed_resume", candidate_id=candidate_id):
+        upsert_resume_chunks(candidate_id, resume_text, metadata={"job_id": str(job_id)})
+        chunk_records = get_resume_chunk_embeddings(candidate_id)
 
     # 3. Similarity scoring — weighted max similarity across resume chunks
-    similarity_score, best_chunk, best_section = max_similarity_to_chunks(jd_embedding, chunk_records)
+    with stage("similarity", candidate_id=candidate_id):
+        similarity_score, best_chunk, best_section = max_similarity_to_chunks(jd_embedding, chunk_records)
     print(f"Max weighted similarity: {similarity_score:.4f} (threshold: {SIMILARITY_THRESHOLD}, section: {best_section})")
     if best_chunk:
         preview = best_chunk[:150].replace("\n", " ")
         print(f"Best matching section content: {preview}...")
 
     # 4. LLM verdict
-    verdict = get_llm_verdict(jd_text, resume_text, similarity_score, threshold=SIMILARITY_THRESHOLD)
+    with stage("llm_verdict", candidate_id=candidate_id):
+        verdict = get_llm_verdict(jd_text, resume_text, similarity_score, threshold=SIMILARITY_THRESHOLD)
     print(f"Verdict: {verdict['status']} — {verdict['reasoning']}")
 
     # 5. Update Supabase (only match_score + status columns exist)
    # 5. Update Supabase
-    update_candidate(
-        candidate_id=candidate_id,
-        match_score=similarity_score,
-        status=verdict["status"],
-    )
+    with stage("db_write", candidate_id=candidate_id):
+        update_candidate(
+            candidate_id=candidate_id,
+            match_score=similarity_score,
+            status=verdict["status"],
+        )
 
     # 6. If shortlisted, just log — scheduler will call at preferred time
     if verdict["status"] == "shortlisted":

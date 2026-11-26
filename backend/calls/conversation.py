@@ -3,7 +3,11 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
 
 import json
 import re
-from config import supabase, groq_client
+from config import supabase, groq_client, GROQ_LLM_MODEL
+from calls.decision import classify_reply, YES, NO
+from calls.salary import parse_salary
+from calls import persistence
+from telemetry import stage
 
 # ─── In-memory call sessions ───
 # Keyed by Twilio CallSid
@@ -62,11 +66,24 @@ def create_session(call_sid: str, candidate_id: str, job_id: str):
     }
 
     print(f"[conversation] Session created for {call_sid} — candidate: {candidate_id}")
+    persistence.save(_sessions[call_sid])
     return _sessions[call_sid]
 
 
 def get_session(call_sid: str) -> dict | None:
-    return _sessions.get(call_sid)
+    session = _sessions.get(call_sid)
+    if session is None and call_sid:
+        # Server restarted mid-call: resume from the persisted copy if there is one.
+        restored = persistence.load(call_sid)
+        if restored:
+            restored["restored_after_restart"] = True
+            session = _sessions.setdefault(call_sid, restored)
+            print(f"[conversation] Session restored from Supabase for {call_sid}")
+    return session
+
+
+def save_session(session: dict) -> None:
+    persistence.save(session)
 
 
 def end_session(call_sid: str):
@@ -74,9 +91,19 @@ def end_session(call_sid: str):
     if call_sid in _sessions:
         del _sessions[call_sid]
         print(f"[conversation] Session ended: {call_sid}")
+    persistence.mark_ended(call_sid)
 
 
 MAX_CALL_TURNS = 12
+# Unclear answers are re-asked at most this many times per state; after that the
+# call ends and the candidate is flagged for a human instead of guessing.
+MAX_CLARIFICATIONS = 1
+
+CLARIFY_PROMPTS = {
+    "consent": "Sorry, I didn't catch that. Do you consent to proceed with this screening? Please say yes or no.",
+    "salary": "I'm sorry, I didn't catch that. Could you please tell me your expected annual salary, for example, eight lakhs per annum?",
+    "salary_negotiation": "Sorry, I didn't catch that. Would you be open to aligning with the company's budget range? Please say yes or no.",
+}
 
 # ─── State machine ───
 # States: consent → salary → salary_negotiation → hr_questions → closing → done
@@ -91,6 +118,19 @@ def _transition_state(session: dict, next_state: str):
             raise ValueError(f"Illegal state transition from {current_state} to {next_state}")
     session["state"] = next_state
     session.setdefault("state_history", []).append(next_state)
+
+
+def _clarify_or_escalate(session: dict, state: str) -> dict:
+    """Re-ask an unclear answer once; on the next unclear answer end the call
+    and flag the candidate for human review."""
+    counts = session.setdefault("clarifications", {})
+    counts[state] = counts.get(state, 0) + 1
+    if counts[state] > MAX_CLARIFICATIONS:
+        _transition_state(session, "done")
+        session["needs_human_review"] = f"unclear answer in {state}"
+        _update_candidate_status(session, "pending_human_review")
+        return {"action": "end_call", "audio_file": "closing", "state": "done"}
+    return {"action": "dynamic", "dynamic_text": CLARIFY_PROMPTS[state], "state": state}
 
 
 def process_response(call_sid: str, transcribed_text: str) -> dict:
@@ -111,45 +151,61 @@ def process_response(call_sid: str, transcribed_text: str) -> dict:
 
     if session.get("turn_count", 0) >= MAX_CALL_TURNS and session.get("state") not in ["done", "closing"]:
         session["state"] = "done"
+        # Recorded on the session too, so the final summary write keeps this
+        # status instead of overwriting it with interviewed/rejected.
+        session["needs_human_review"] = "turn limit reached"
         _update_candidate_status(session, "pending_human_review")
         return {"action": "end_call", "audio_file": "closing", "state": "done"}
 
     state = session["state"]
-    text = transcribed_text.lower().strip()
     session["turn_count"] = session.get("turn_count", 0) + 1
 
     print(f"[conversation] State: {state} | Response: {transcribed_text}")
 
     # ── STATE: consent ──
     if state == "consent":
-        if _is_yes(text):
+        session["transcript"].append({
+            "question": "Do you consent to proceed?",
+            "answer": transcribed_text
+        })
+        reply = classify_reply(transcribed_text)
+        if reply == YES:
+            session["consent_given"] = True
             _transition_state(session, "salary")
-            session["transcript"].append({
-                "question": "Do you consent to proceed?",
-                "answer": transcribed_text
-            })
             return {"action": "play_audio", "audio_file": "salary_question", "state": "salary"}
-        else:
+        if reply == NO:
+            session["consent_given"] = False
             _transition_state(session, "done")
-            session["transcript"].append({
-                "question": "Do you consent to proceed?",
-                "answer": transcribed_text
-            })
             return {"action": "end_call", "audio_file": "consent_declined", "state": "done"}
+        return _clarify_or_escalate(session, "consent")
 
     # ── STATE: salary ──
     elif state == "salary":
-        salary = _extract_salary(transcribed_text)
-        session["salary_answer"] = salary
         session["transcript"].append({
             "question": "What is your expected annual salary in lakhs?",
             "answer": transcribed_text
         })
+        parsed = parse_salary(transcribed_text)
+        if parsed.needs_clarification:
+            return _clarify_or_escalate(session, "salary")
 
+        salary = parsed.annual_inr
+        session["salary_answer"] = salary
+        session["salary_confidence"] = parsed.confidence
         budget = session["budget"]
-        print(f"[DEBUG] salary={salary} type={type(salary)} | budget={budget} type={type(budget)}")
+        print(f"[conversation] salary={salary} ({parsed.reason}, {parsed.confidence}) | budget={budget}")
 
-        if salary and budget and salary <= budget:
+        if not budget:
+            # Job has no usable budget: record the expectation, continue the
+            # interview, and let a human make the salary decision.
+            session["needs_human_review"] = "job budget missing"
+            _transition_state(session, "hr_questions")
+            return {
+                "action": "play_audio",
+                "audio_file": "transition_to_hr",
+                "state": "hr_questions"
+            }
+        if salary <= budget:
             # Salary within budget — proceed to HR questions
             _transition_state(session, "hr_questions")
             session["salary_accepted"] = True
@@ -158,7 +214,7 @@ def process_response(call_sid: str, transcribed_text: str) -> dict:
                 "audio_file": "transition_to_hr",
                 "state": "hr_questions"
             }
-        elif salary and budget and salary > budget:
+        else:
             # Salary over budget — negotiate once per call
             session["negotiation_prompt_count"] = session.get("negotiation_prompt_count", 0) + 1
             if session["negotiation_prompt_count"] > 1:
@@ -176,13 +232,6 @@ def process_response(call_sid: str, transcribed_text: str) -> dict:
                 "audio_file": "salary_over_budget",
                 "state": "salary_negotiation"
             }
-        else:
-            # Could not extract salary — ask again
-            return {
-                "action": "dynamic",
-                "dynamic_text": "I'm sorry, I didn't catch that. Could you please tell me your expected annual salary in lakhs?",
-                "state": "salary"
-            }
 
     # ── STATE: salary_negotiation ──
     elif state == "salary_negotiation":
@@ -190,8 +239,9 @@ def process_response(call_sid: str, transcribed_text: str) -> dict:
             "question": "Would you be open to the company budget?",
             "answer": transcribed_text
         })
+        reply = classify_reply(transcribed_text)
 
-        if _is_yes(text):
+        if reply == YES:
             _transition_state(session, "hr_questions")
             session["salary_accepted"] = True
             return {
@@ -199,6 +249,8 @@ def process_response(call_sid: str, transcribed_text: str) -> dict:
                 "audio_file": "transition_to_hr",
                 "state": "hr_questions"
             }
+        elif reply != NO:
+            return _clarify_or_escalate(session, "salary_negotiation")
         else:
             _transition_state(session, "done")
             session["salary_accepted"] = False
@@ -241,73 +293,52 @@ def process_response(call_sid: str, transcribed_text: str) -> dict:
     return {"action": "end_call", "audio_file": "closing", "state": "done"}
 
 
-def finalize_call(call_sid: str):
+def finalize_call(call_sid: str, reason: str | None = None):
     """
     Called when call ends. Generates summary and updates Supabase.
+
+    Idempotent: the session is removed from memory atomically first, so a
+    status callback and the post-call background task cannot both finalize it.
+    `reason` marks calls that ended before the flow finished (hang-up, lost
+    session) so they go to a human instead of being scored as complete.
     """
-    session = get_session(call_sid)
+    session = _sessions.pop(call_sid, None) or persistence.load(call_sid)
     if not session:
         return
+    persistence.mark_ended(call_sid)
+
+    if reason:
+        session["needs_human_review"] = reason
 
     transcript = session["transcript"]
     if not transcript:
-        end_session(call_sid)
+        if reason:
+            _update_candidate_status(session, "pending_human_review")
         return
 
-    summary = _generate_summary(session)
-    _save_summary(session, summary)
-    end_session(call_sid)
+    if session.get("consent_given") is False:
+        # No interview took place; no LLM report is needed.
+        summary = (f"{session['candidate_name']} declined consent to the automated screening call. "
+                   "No interview was conducted.")
+    else:
+        with stage("summary_generation", call_sid=call_sid, candidate_id=session.get("candidate_id")):
+            summary = _generate_summary(session)
+    with stage("summary_db_write", call_sid=call_sid, candidate_id=session.get("candidate_id")):
+        _save_summary(session, summary)
 
 
 # ─── Helpers ───
-
-def _is_yes(text: str) -> bool:
-    """Detect affirmative responses."""
-    yes_words = ["yes", "yeah", "yep", "sure", "okay", "ok",
-                 "absolutely", "definitely", "of course", "agree",
-                 "proceed", "happy to", "fine", "alright"]
-    return any(w in text for w in yes_words)
+# The legacy _is_yes and _extract_salary were replaced by calls/decision.py and
+# calls/salary.py. The originals remain in git at commit 5d280df and are measured
+# by backend/eval/decision and backend/eval/salary.
 
 
-def _extract_salary(text: str) -> int | None:
-    """
-    Extract salary number from candidate's response.
-    Handles: '50000', '50k', '5 lakhs', '5 lakh', '1.5 lakh'
-    Returns annual salary as integer or None.
-    """
-    text = text.lower().replace(",", "")
-
-    # Match lakh patterns first
-    lakh_match = re.search(r"(\d+\.?\d*)\s*lakh", text)
-    if lakh_match:
-        val = float(lakh_match.group(1))
-        return int(val * 100000)
-
-    # Match 'k' suffix
-    k_match = re.search(r"(\d+)\s*k", text)
-    if k_match:
-        return int(k_match.group(1)) * 1000
-
-    # Match plain number
-    num_match = re.search(r"\b(\d{4,7})\b", text)
-    if num_match:
-        return int(num_match.group(1))
-
-    # Ask Groq to extract if regex fails
-    try:
-        response = groq_client.chat.completions.create(
-            model="qwen/qwen3.6-27b",
-            messages=[{
-                "role": "user",
-                "content": f"Extract the annual salary in INR as a plain integer from: '{text}'. Return only the number, nothing else. If you cannot find a number return 0."
-            }],
-            max_tokens=20,
-            temperature=0,
-        )
-        val = int(response.choices[0].message.content.strip())
-        return val if val > 0 else None
-    except Exception:
-        return None
+def _salary_lines(session: dict) -> tuple[str, str]:
+    salary = session.get("salary_answer")
+    salary_text = f"₹{salary:,}" if isinstance(salary, int) else "Not provided"
+    accepted = session.get("salary_accepted")
+    within = {True: "Yes", False: "No"}.get(accepted, "Not determined")
+    return salary_text, within
 
 
 def _generate_summary(session: dict) -> str:
@@ -316,13 +347,14 @@ def _generate_summary(session: dict) -> str:
         f"Q: {item['question']}\nA: {item['answer']}"
         for item in session["transcript"]
     ])
+    salary_text, within_budget = _salary_lines(session)
 
     prompt = f"""You are a senior HR interviewer writing a professional candidate evaluation report.
 
 Candidate Name: {session['candidate_name']}
 Position Applied For: {session['job_title']}
-Annual Salary Expected: ₹{session.get('salary_answer', 'Not provided'):,}
-Salary Within Budget: {'Yes' if session.get('salary_accepted') else 'No'}
+Annual Salary Expected: {salary_text}
+Salary Within Budget: {within_budget}
 
 Interview Transcript:
 {transcript_text}
@@ -349,7 +381,7 @@ Write only the report. No preamble, no thinking tags, no meta-commentary. Output
     for attempt in range(1, 3):
         try:
             response = groq_client.chat.completions.create(
-                model="qwen/qwen3.6-27b",
+                model=GROQ_LLM_MODEL,
                 messages=[
                     {"role": "system", "content": "You are a professional HR assistant."},
                     {"role": "user", "content": prompt}
@@ -383,8 +415,10 @@ def _save_summary(session: dict, summary: str):
     """Save call summary and update final status in Supabase."""
     try:
         salary_accepted = session.get("salary_accepted")
-        if "Flagged for human review" in summary:
+        if session.get("needs_human_review") or "Flagged for human review" in summary:
             final_status = "pending_human_review"
+        elif session.get("consent_given") is False:
+            final_status = "consent_declined"
         else:
             final_status = "interviewed" if salary_accepted else "rejected"
 

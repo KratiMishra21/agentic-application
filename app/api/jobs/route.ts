@@ -95,7 +95,8 @@ export async function POST(request: Request) {
     }
     if (questions.length > 0 && data?.id) {
   try {
-    await fetch(`http://localhost:8000/pregenerate-questions`, {
+    const backendUrl = (process.env.NEXT_PUBLIC_BACKEND_URL || 'http://localhost:8000').replace(/\/+$/, '');
+    await fetch(`${backendUrl}/pregenerate-questions`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ job_id: data.id, questions }),

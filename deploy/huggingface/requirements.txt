@@ -1,0 +1,24 @@
+# Python packages for the HireMind backend on a Hugging Face Gradio (ZeroGPU) Space.
+# Gradio and `spaces` are provided by the Space itself (sdk_version in README.md).
+# torch comes in through silero-vad; on ZeroGPU the standard torch build is expected,
+# so the CPU-only index is NOT used here.
+# Versions are left open so they stay compatible with Gradio's own requirements.
+fastapi
+uvicorn
+python-dotenv
+requests
+supabase
+groq
+twilio
+APScheduler
+pytz
+pypdf
+pymupdf
+pytesseract
+pillow
+chromadb
+gTTS
+silero-vad
+onnxruntime
+numpy
+scipy

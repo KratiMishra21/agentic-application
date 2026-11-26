@@ -12,3 +12,6 @@ pydub
 gtts
 apscheduler
 pytz
+silero-vad
+scipy
+numpy

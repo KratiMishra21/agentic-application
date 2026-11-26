@@ -1,0 +1,22 @@
+# Packages for the deployed backend (Docker / Hugging Face Spaces).
+# torch is installed separately in the Dockerfile from the CPU-only index (much smaller).
+# openai-whisper and pydub are not listed: transcription runs on Groq, and pydub is unused.
+fastapi==0.137.1
+uvicorn==0.49.0
+python-dotenv==1.2.2
+requests==2.34.2
+supabase==2.31.0
+groq==1.4.0
+twilio==9.10.9
+APScheduler==3.11.3
+pytz==2026.2
+pypdf==6.13.3
+pymupdf==1.28.0
+pytesseract==0.3.13
+pillow==12.3.0
+chromadb==1.5.9
+gTTS==2.5.4
+silero-vad==6.2.3
+onnxruntime==1.27.0
+numpy==2.4.6
+scipy==1.18.1

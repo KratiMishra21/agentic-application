@@ -10,7 +10,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "HireAI | AI-Powered Hiring",
+  title: "HireMind | AI-Powered Hiring",
   description: "Agentic AI hiring platform with RAG, voice screening, and automated summaries.",
 };
 

@@ -4,6 +4,18 @@ import hashlib
 from pypdf import PdfReader
 from config import get_resume_full_path, CACHE_DIR
 
+# OCR fallback for scanned (image-only) PDFs. Settings match the evaluation
+# pipeline (backend/eval/screening/score_all_pairs.py): PyMuPDF render at 2x
+# (144 DPI), Tesseract page segmentation mode 6.
+OCR_ZOOM = 2
+OCR_CONFIG = "--psm 6"
+if os.getenv("TESSERACT_CMD"):
+    try:
+        import pytesseract as _pt
+        _pt.pytesseract.tesseract_cmd = os.getenv("TESSERACT_CMD")
+    except ImportError:
+        pass
+
 os.makedirs(CACHE_DIR, exist_ok=True)
 
 
@@ -49,6 +61,10 @@ def extract_text_from_pdf(resume_path: str, use_cache: bool = True) -> str:
 
     full_text = "\n".join(text_parts).strip()
 
+    if not full_text:
+        # No text layer (scanned resume): fall back to OCR.
+        full_text = _ocr_pdf(full_path)
+
     # Basic cleanup: collapse excessive whitespace
     full_text = "\n".join(line.strip() for line in full_text.splitlines() if line.strip())
 
@@ -57,6 +73,31 @@ def extract_text_from_pdf(resume_path: str, use_cache: bool = True) -> str:
             f.write(full_text)
 
     return full_text
+
+
+def _ocr_pdf(full_path: str) -> str:
+    """OCR every page of an image-only PDF. Returns "" if OCR is unavailable or fails."""
+    try:
+        import fitz
+        import pytesseract
+        from PIL import Image
+    except ImportError as e:
+        print(f"[extract_text] OCR unavailable ({e}); scanned PDF cannot be read: {full_path}")
+        return ""
+    try:
+        doc = fitz.open(full_path)
+        parts = []
+        for page in doc:
+            pix = page.get_pixmap(matrix=fitz.Matrix(OCR_ZOOM, OCR_ZOOM), alpha=False)
+            image = Image.frombytes("RGB", [pix.width, pix.height], pix.samples)
+            page_text = pytesseract.image_to_string(image, config=OCR_CONFIG)
+            if page_text.strip():
+                parts.append(page_text.strip())
+        print(f"[extract_text] OCR fallback used for {os.path.basename(full_path)}")
+        return "\n".join(parts).strip()
+    except Exception as e:
+        print(f"[extract_text] OCR failed for {full_path}: {e}")
+        return ""
 
 
 # ─── Quick test when run directly ───

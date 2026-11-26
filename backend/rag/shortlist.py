@@ -1,9 +1,9 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
 import json
-from config import groq_client
+from config import groq_client, GROQ_LLM_MODEL
 
-GROQ_MODEL = "qwen/qwen3.6-27b"
+GROQ_MODEL = GROQ_LLM_MODEL
 
 SIMILARITY_THRESHOLD = 0.35
 
@@ -33,9 +33,40 @@ Respond ONLY with a JSON object in this exact format, no markdown, no extra text
 """
 
 
+MAX_VERDICT_ATTEMPTS = 2
+
+
+def _parse_verdict(content: str) -> dict:
+    import re
+    # Strip Qwen thinking tags <think>...</think>
+    content = re.sub(r'<think>.*?</think>', '', content, flags=re.DOTALL).strip()
+
+    # Strip markdown fences if present
+    if content.startswith("```"):
+        content = re.sub(r'^```(?:json)?\s*', '', content)
+        content = re.sub(r'\s*```$', '', content).strip()
+
+    # Extract JSON object if extra text surrounds it
+    json_match = re.search(r'\{.*\}', content, re.DOTALL)
+    if json_match:
+        content = json_match.group(0)
+
+    verdict = json.loads(content)
+
+    # Validate expected keys
+    if not all(k in verdict for k in ("shortlist", "status", "reasoning")):
+        raise ValueError("Missing expected keys in LLM response")
+    if verdict["status"] not in ("shortlisted", "rejected"):
+        raise ValueError(f"Unexpected status {verdict['status']!r}")
+    return verdict
+
+
 def get_llm_verdict(jd_text: str, resume_text: str, similarity_score: float, threshold: float = SIMILARITY_THRESHOLD) -> dict:
     """
     Ask Groq LLM for a shortlist verdict based on JD, resume, and similarity score.
+
+    API errors and unparseable output are retried once (MAX_VERDICT_ATTEMPTS);
+    if both attempts fail the candidate gets status "error" for a human to review.
 
     Returns:
         dict with keys: shortlist (bool), status (str), reasoning (str)
@@ -47,50 +78,36 @@ def get_llm_verdict(jd_text: str, resume_text: str, similarity_score: float, thr
         threshold=threshold,
     )
 
-    try:
-        response = groq_client.chat.completions.create(
-            model=GROQ_MODEL,
-            messages=[
-                {"role": "system", "content": "You are a precise JSON-only response generator."},
-                {"role": "user", "content": prompt},
-            ],
-            temperature=0,
-            max_tokens=1024,
-            extra_body={"reasoning_effort": "none"}
-        )
+    last_error = None
+    for attempt in range(1, MAX_VERDICT_ATTEMPTS + 1):
+        try:
+            response = groq_client.chat.completions.create(
+                model=GROQ_MODEL,
+                messages=[
+                    {"role": "system", "content": "You are a precise JSON-only response generator."},
+                    {"role": "user", "content": prompt},
+                ],
+                temperature=0,
+                max_tokens=1024,
+                extra_body={"reasoning_effort": "none"}
+            )
 
-        content = response.choices[0].message.content.strip()
-        print(f"[DEBUG] Raw LLM response: {repr(content)}")
+            content = response.choices[0].message.content.strip()
+            print(f"[DEBUG] Raw LLM response: {repr(content)}")
+            return _parse_verdict(content)
 
-        # Strip Qwen thinking tags <think>...</think>
-        import re
-        content = re.sub(r'<think>.*?</think>', '', content, flags=re.DOTALL).strip()
+        except Exception as e:
+            last_error = e
+            print(f"[shortlist] LLM verdict attempt {attempt}/{MAX_VERDICT_ATTEMPTS} failed: {e}")
+            if attempt < MAX_VERDICT_ATTEMPTS:
+                import time
+                time.sleep(2)
 
-        # Strip markdown fences if present
-        if content.startswith("```"):
-            content = re.sub(r'^```(?:json)?\s*', '', content)
-            content = re.sub(r'\s*```$', '', content).strip()
-
-        # Extract JSON object if extra text surrounds it
-        json_match = re.search(r'\{.*\}', content, re.DOTALL)
-        if json_match:
-            content = json_match.group(0)
-
-        verdict = json.loads(content)
-
-        # Validate expected keys
-        if not all(k in verdict for k in ("shortlist", "status", "reasoning")):
-            raise ValueError("Missing expected keys in LLM response")
-
-        return verdict
-
-    except Exception as e:
-        print(f"[shortlist] LLM verdict failed: {e}")
-        return {
-            "shortlist": False,
-            "status": "error",
-            "reasoning": f"LLM verdict could not be generated: {e}",
-        }
+    return {
+        "shortlist": False,
+        "status": "error",
+        "reasoning": f"LLM verdict could not be generated: {last_error}",
+    }
 
 
 # ─── Quick test when run directly ───

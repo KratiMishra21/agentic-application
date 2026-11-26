@@ -12,6 +12,12 @@ from calls.call_handler import (
     handle_recording,
     handle_status,
 )
+from calls import transcribe as _transcribe
+from calls.speech_gate import warm_up_in_background
+
+# Load the speech-gate VAD now (~20 s), not during a call's first webhook.
+if _transcribe.SPEECH_GATE:
+    warm_up_in_background()
 
 # ─── App Setup ───
 app = FastAPI(
@@ -25,7 +31,11 @@ app.mount("/audio", StaticFiles(directory=audio_path), name="audio")
 # ─── CORS — allow Next.js frontend to talk to this server ───
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000"],  # Next.js dev server
+    # Next.js dev server, plus any deployed website addresses listed in FRONTEND_ORIGINS
+    # (comma-separated, e.g. "https://hiremind.vercel.app").
+    allow_origins=["http://localhost:3000"] + [
+        o.strip().rstrip("/") for o in os.getenv("FRONTEND_ORIGINS", "").split(",") if o.strip()
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -118,7 +128,7 @@ def get_candidates(job_id: str | None = None):
 
         query = supabase.table("candidates").select(
             "id, name, email, phone, status, match_score, created_at, resume_path, job_id, jobs(title)"
-        ).order("match_score", ascending=False)
+        ).order("match_score", desc=True)
 
         if job_id:
             query = query.eq("job_id", job_id)

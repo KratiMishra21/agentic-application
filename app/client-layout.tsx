@@ -39,7 +39,7 @@ export default function ClientLayout({
             <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-blue-500 to-cyan-400 text-sm font-black text-white shadow-lg shadow-blue-500/30">
               H
             </span>
-            <span className="text-foreground">HireAI</span>
+            <span className="text-foreground">HireMind</span>
           </a>
 
           <nav className="flex flex-wrap items-center justify-end gap-1 text-sm sm:gap-2">

@@ -1,0 +1,35 @@
+# Only backend code goes into the Docker image. Keep secrets, local data and the
+# website out of it.
+**/.env
+**/.env.*
+.git
+node_modules
+.next
+venv
+.venv
+backend/venv
+**/__pycache__
+**/*.pyc
+
+# local data and caches (re-created on the server when needed)
+backend/chroma_db
+backend/rag/chroma_db
+backend/resumes_cache
+backend/eval_resumes
+backend/asr_test_audio
+backend/asr_test_audio_twilio_original
+backend/eval
+backend/*.csv
+public/uploads
+public/audio
+
+# not needed by the backend
+app
+components
+lib
+paper
+results
+data
+rag
+uploads
+ngrok.exe
